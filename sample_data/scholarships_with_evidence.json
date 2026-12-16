@@ -37,7 +37,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -85,8 +85,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -316,7 +316,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -364,8 +364,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -603,7 +603,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -651,8 +651,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -967,8 +967,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-12T16:28:00+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -1300,7 +1300,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -1348,8 +1348,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -1663,7 +1663,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -1711,8 +1711,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -1911,8 +1911,8 @@
     "renewal_requirements": "Will the Kotak Kanya Scholarship 2026 be renewed only for one year or more than one year? / The scholarship will be operational and run through till the completion of the girl student’s professional graduation degree or professional courses pursued alongside graduation. However, for the scholarship renewal in successive years, the scholars must fulfil the following renewal criteria:",
     "academic_year": "2026-27",
     "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-15 (0 days left)",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-15 has passed",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -1960,9 +1960,9 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-15T21:15:36+00:00",
-    "last_verified": "2026-12-15T21:15:36+00:00",
-    "last_changed": "2026-12-02T23:37:57+00:00",
+    "last_seen": "2026-12-16T13:21:25+00:00",
+    "last_verified": "2026-12-16T13:21:25+00:00",
+    "last_changed": "2026-12-16T13:21:25+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1200,
     "discovered_via": "seed",
@@ -2366,6 +2366,17 @@
         "source_url": "https://www.kotakeducationfoundation.org/kotak-kanya-scholarship",
         "old_evidence": null,
         "new_evidence": null
+      },
+      {
+        "detected_at": "2026-12-16T13:21:25+00:00",
+        "run_id": 37,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://www.kotakeducationfoundation.org/kotak-kanya-scholarship",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -2406,7 +2417,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -2454,8 +2465,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -2655,7 +2666,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -2703,8 +2714,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -3036,8 +3047,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-12T16:28:00+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -3338,7 +3349,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -3386,8 +3397,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-11T17:27:24+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -3617,7 +3628,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -3665,8 +3676,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -4061,8 +4072,8 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-15T21:15:37+00:00",
-    "last_verified": "2026-12-15T21:15:37+00:00",
+    "last_seen": "2026-12-16T13:21:27+00:00",
+    "last_verified": "2026-12-16T13:21:27+00:00",
     "last_changed": "2026-11-11T22:00:35+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 123,
@@ -4271,7 +4282,7 @@
     "academic_year": "2026-27",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-20 (5 days left)",
+    "status_reason": "Closes on 2026-12-20 (4 days left)",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -4319,8 +4330,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:38+00:00",
-    "last_seen": "2026-12-15T21:15:40+00:00",
-    "last_verified": "2026-12-15T21:15:40+00:00",
+    "last_seen": "2026-12-16T13:21:31+00:00",
+    "last_verified": "2026-12-16T13:21:31+00:00",
     "last_changed": "2026-12-09T13:55:20+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1474,
@@ -4586,7 +4597,7 @@
     "academic_year": "2026-27",
     "status_statement": "Applications for the 2026-27 scholarships are now closed.",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 33 consecutive runs ()",
+    "status_reason": "Official source unreachable for 34 consecutive runs ()",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 97.0,
     "score_breakdown": [
@@ -4636,8 +4647,8 @@
     "first_seen": "2026-11-11T22:00:41+00:00",
     "last_seen": "2026-11-11T22:16:52+00:00",
     "last_verified": "2026-11-11T22:16:52+00:00",
-    "last_changed": "2026-12-15T21:15:44+00:00",
-    "consecutive_failures": 33,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 34,
     "current_snapshot_id": 411,
     "discovered_via": "link",
     "evidence": [
@@ -5142,6 +5153,17 @@
         "source_url": "https://scholarships.reliancefoundation.org/PG_Scholarship",
         "old_evidence": null,
         "new_evidence": ""
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://scholarships.reliancefoundation.org/PG_Scholarship",
+        "new_value": null,
+        "source_url": "https://scholarships.reliancefoundation.org/PG_Scholarship",
+        "old_evidence": null,
+        "new_evidence": ""
       }
     ]
   },
@@ -5184,7 +5206,7 @@
     "academic_year": "2026-27",
     "status_statement": "Applications for the 2026-27 scholarships are now closed.",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 33 consecutive runs ()",
+    "status_reason": "Official source unreachable for 34 consecutive runs ()",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 97.0,
     "score_breakdown": [
@@ -5234,8 +5256,8 @@
     "first_seen": "2026-11-11T22:00:41+00:00",
     "last_seen": "2026-11-11T22:16:52+00:00",
     "last_verified": "2026-11-11T22:16:52+00:00",
-    "last_changed": "2026-12-15T21:15:44+00:00",
-    "consecutive_failures": 33,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 34,
     "current_snapshot_id": 408,
     "discovered_via": "link",
     "evidence": [
@@ -5748,6 +5770,17 @@
         "source_url": "https://scholarships.reliancefoundation.org/UG_Scholarship",
         "old_evidence": null,
         "new_evidence": ""
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://scholarships.reliancefoundation.org/UG_Scholarship",
+        "new_value": null,
+        "source_url": "https://scholarships.reliancefoundation.org/UG_Scholarship",
+        "old_evidence": null,
+        "new_evidence": ""
       }
     ]
   },
@@ -5788,7 +5821,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 94.0,
     "score_breakdown": [
@@ -5836,8 +5869,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -6010,7 +6043,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 94.0,
     "score_breakdown": [
@@ -6058,8 +6091,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-11T17:27:24+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -6275,7 +6308,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 94.0,
     "score_breakdown": [
@@ -6323,8 +6356,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -6529,7 +6562,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 94.0,
     "score_breakdown": [
@@ -6577,8 +6610,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -6799,8 +6832,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:41+00:00",
-    "last_verified": "2026-12-15T21:15:41+00:00",
+    "last_seen": "2026-12-16T13:21:31+00:00",
+    "last_verified": "2026-12-16T13:21:31+00:00",
     "last_changed": "2026-11-18T09:28:49+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1380,
@@ -7001,7 +7034,7 @@
     "academic_year": "2024-25",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 33 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 34 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 93.0,
     "score_breakdown": [
@@ -7051,8 +7084,8 @@
     "first_seen": "2026-11-11T22:00:41+00:00",
     "last_seen": "2026-11-11T22:16:52+00:00",
     "last_verified": "2026-11-11T22:16:52+00:00",
-    "last_changed": "2026-12-15T21:15:44+00:00",
-    "consecutive_failures": 33,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 34,
     "current_snapshot_id": 553,
     "discovered_via": "link",
     "evidence": [
@@ -7554,6 +7587,17 @@
         "source_url": "https://pdf.aicte.gov.in/",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://pdf.aicte.gov.in/",
+        "new_value": null,
+        "source_url": "https://pdf.aicte.gov.in/",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -7594,7 +7638,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -7642,8 +7686,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -7760,7 +7804,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -7808,8 +7852,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -7927,7 +7971,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -7975,8 +8019,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -8222,8 +8266,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-11-11T22:00:43+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -8417,7 +8461,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRED",
-    "status_reason": "Closing date 2026-09-23 has passed",
+    "status_reason": "Could not re-verify in run 37: HTTP 403",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -8467,8 +8511,8 @@
     "first_seen": "2026-11-11T22:00:43+00:00",
     "last_seen": "2026-12-15T21:15:43+00:00",
     "last_verified": "2026-12-15T21:15:43+00:00",
-    "last_changed": "2026-12-14T16:37:44+00:00",
-    "consecutive_failures": 0,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 1,
     "current_snapshot_id": 497,
     "discovered_via": "link",
     "evidence": [
@@ -8742,6 +8786,17 @@
         "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=1&detail=57135744",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=1&detail=57135744",
+        "new_value": null,
+        "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=1&detail=57135744",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -8782,7 +8837,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRED",
-    "status_reason": "Closing date 2026-09-24 has passed",
+    "status_reason": "Could not re-verify in run 37: HTTP 403",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -8832,8 +8887,8 @@
     "first_seen": "2026-11-11T22:00:43+00:00",
     "last_seen": "2026-12-15T21:15:43+00:00",
     "last_verified": "2026-12-15T21:15:43+00:00",
-    "last_changed": "2026-12-14T16:37:44+00:00",
-    "consecutive_failures": 0,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 1,
     "current_snapshot_id": 498,
     "discovered_via": "link",
     "evidence": [
@@ -9107,6 +9162,17 @@
         "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?origin=4&status=3&subjectGrps=&daad=&q=&page=3&detail=57135743",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?origin=4&status=3&subjectGrps=&daad=&q=&page=3&detail=57135743",
+        "new_value": null,
+        "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?origin=4&status=3&subjectGrps=&daad=&q=&page=3&detail=57135743",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -9147,7 +9213,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRED",
-    "status_reason": "Closing date 2026-10-15 has passed",
+    "status_reason": "Could not re-verify in run 37: HTTP 403",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -9197,8 +9263,8 @@
     "first_seen": "2026-11-11T22:00:43+00:00",
     "last_seen": "2026-12-15T21:15:43+00:00",
     "last_verified": "2026-12-15T21:15:43+00:00",
-    "last_changed": "2026-12-14T16:37:44+00:00",
-    "consecutive_failures": 0,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 1,
     "current_snapshot_id": 1062,
     "discovered_via": "link",
     "evidence": [
@@ -9488,6 +9554,17 @@
         "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=2&detail=50109971",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=2&detail=50109971",
+        "new_value": null,
+        "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=2&detail=50109971",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -9528,7 +9605,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRED",
-    "status_reason": "Closing date 2026-10-15 has passed",
+    "status_reason": "Could not re-verify in run 37: HTTP 403",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -9578,8 +9655,8 @@
     "first_seen": "2026-11-11T22:00:43+00:00",
     "last_seen": "2026-12-15T21:15:43+00:00",
     "last_verified": "2026-12-15T21:15:43+00:00",
-    "last_changed": "2026-12-14T16:37:44+00:00",
-    "consecutive_failures": 0,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 1,
     "current_snapshot_id": 502,
     "discovered_via": "link",
     "evidence": [
@@ -9861,6 +9938,17 @@
         "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=1&detail=57135742",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=1&detail=57135742",
+        "new_value": null,
+        "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=1&detail=57135742",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -9903,7 +9991,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 33 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 34 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 86.0,
     "score_breakdown": [
@@ -9953,8 +10041,8 @@
     "first_seen": "2026-11-11T22:00:43+00:00",
     "last_seen": "2026-11-11T22:16:53+00:00",
     "last_verified": "2026-11-11T22:16:53+00:00",
-    "last_changed": "2026-12-15T21:15:44+00:00",
-    "consecutive_failures": 33,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 34,
     "current_snapshot_id": 517,
     "discovered_via": "link",
     "evidence": [
@@ -10432,6 +10520,17 @@
         "source_url": "https://yukti.mic.gov.in/aicte-fellowship",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://yukti.mic.gov.in/aicte-fellowship",
+        "new_value": null,
+        "source_url": "https://yukti.mic.gov.in/aicte-fellowship",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -10521,8 +10620,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 376,
@@ -10779,8 +10878,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 383,
@@ -11040,8 +11139,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 380,
@@ -11296,8 +11395,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 394,
@@ -11642,8 +11741,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 384,
@@ -11883,8 +11982,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 374,
@@ -12152,8 +12251,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 388,
@@ -12514,8 +12613,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 389,
@@ -12868,8 +12967,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 386,
@@ -13231,8 +13330,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 390,
@@ -13611,8 +13710,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 387,
@@ -13872,8 +13971,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 378,
@@ -14129,8 +14228,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 396,
@@ -14400,7 +14499,7 @@
     "academic_year": "2025-26",
     "status_statement": "Portal is open for Students.",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 33 consecutive runs (ConnectTimeout: HTTPSConnectionPool(host='scholarships.punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='scholar)",
+    "status_reason": "Official source unreachable for 34 consecutive runs (ConnectTimeout: HTTPSConnectionPool(host='scholarships.punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='scholar)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 85.0,
     "score_breakdown": [
@@ -14450,8 +14549,8 @@
     "first_seen": "2026-11-11T22:00:37+00:00",
     "last_seen": "2026-11-11T22:16:47+00:00",
     "last_verified": "2026-11-11T22:16:47+00:00",
-    "last_changed": "2026-12-15T21:15:44+00:00",
-    "consecutive_failures": 33,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 34,
     "current_snapshot_id": 137,
     "discovered_via": "seed",
     "evidence": [
@@ -14921,6 +15020,17 @@
         "source_url": "https://scholarships.punjab.gov.in/",
         "old_evidence": null,
         "new_evidence": "ConnectTimeout: HTTPSConnectionPool(host='scholarships.punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='scholar"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://scholarships.punjab.gov.in/",
+        "new_value": null,
+        "source_url": "https://scholarships.punjab.gov.in/",
+        "old_evidence": null,
+        "new_evidence": "ConnectTimeout: HTTPSConnectionPool(host='scholarships.punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='scholar"
       }
     ]
   },
@@ -14969,7 +15079,7 @@
     "academic_year": "2020-21",
     "status_statement": "Applications for the Fellowships/Scholarships/Awards are invited from registered and eligible students every year through Chairpersons of Centres/Deans of Schools and are awarded on the recommendations of the Committees constituted for the purpose. Details can be avail from Room No.020 (Ground Floor",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 33 consecutive runs ()",
+    "status_reason": "Official source unreachable for 34 consecutive runs ()",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 85.0,
     "score_breakdown": [
@@ -15019,8 +15129,8 @@
     "first_seen": "2026-11-11T22:00:40+00:00",
     "last_seen": "2026-11-11T22:16:50+00:00",
     "last_verified": "2026-11-11T22:16:50+00:00",
-    "last_changed": "2026-12-15T21:15:44+00:00",
-    "consecutive_failures": 33,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 34,
     "current_snapshot_id": 398,
     "discovered_via": "link",
     "evidence": [
@@ -15562,6 +15672,17 @@
         "source_url": "https://www.jnu.ac.in/content/fellowshipsscholarships",
         "old_evidence": null,
         "new_evidence": ""
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www.jnu.ac.in/content/fellowshipsscholarships",
+        "new_value": null,
+        "source_url": "https://www.jnu.ac.in/content/fellowshipsscholarships",
+        "old_evidence": null,
+        "new_evidence": ""
       }
     ]
   },
@@ -15602,7 +15723,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "ACTIVE",
-    "status_reason": "Open until 2027-10-01",
+    "status_reason": "Could not re-verify in run 37: HTTP 403",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 84.0,
     "score_breakdown": [
@@ -15652,8 +15773,8 @@
     "first_seen": "2026-11-11T22:00:43+00:00",
     "last_seen": "2026-12-15T21:15:43+00:00",
     "last_verified": "2026-12-15T21:15:43+00:00",
-    "last_changed": "2026-12-14T16:37:44+00:00",
-    "consecutive_failures": 0,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 1,
     "current_snapshot_id": 884,
     "discovered_via": "link",
     "evidence": [
@@ -15919,6 +16040,17 @@
         "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=&origin=&subjectGrps=&daad=&intention=&q=&page=1&detail=50026200",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=&origin=&subjectGrps=&daad=&intention=&q=&page=1&detail=50026200",
+        "new_value": null,
+        "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=&origin=&subjectGrps=&daad=&intention=&q=&page=1&detail=50026200",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -15959,7 +16091,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 82.0,
     "score_breakdown": [
@@ -16007,8 +16139,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -16187,8 +16319,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-11-11T22:00:43+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -16343,8 +16475,8 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-15T21:15:35+00:00",
-    "last_verified": "2026-12-15T21:15:35+00:00",
+    "last_seen": "2026-12-16T13:21:24+00:00",
+    "last_verified": "2026-12-16T13:21:24+00:00",
     "last_changed": "2026-11-11T22:00:34+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1523,
@@ -16510,7 +16642,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 82.0,
     "score_breakdown": [
@@ -16558,8 +16690,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -16798,8 +16930,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 377,
@@ -17040,8 +17172,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 385,
@@ -17302,8 +17434,8 @@
       }
     ],
     "first_seen": "2026-11-12T09:19:26+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 606,
@@ -17586,8 +17718,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 395,
@@ -17867,8 +17999,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 379,
@@ -18092,8 +18224,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 381,
@@ -18334,8 +18466,8 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-15T21:15:37+00:00",
-    "last_verified": "2026-12-15T21:15:37+00:00",
+    "last_seen": "2026-12-16T13:21:26+00:00",
+    "last_verified": "2026-12-16T13:21:26+00:00",
     "last_changed": "2026-12-08T12:55:10+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 122,
@@ -18510,11 +18642,11 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-15T21:15:38+00:00",
-    "last_verified": "2026-12-15T21:15:38+00:00",
+    "last_seen": "2026-12-16T13:21:29+00:00",
+    "last_verified": "2026-12-16T13:21:29+00:00",
     "last_changed": "2026-11-11T22:00:36+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 125,
+    "current_snapshot_id": 1552,
     "discovered_via": "seed",
     "evidence": [
       {
@@ -18522,7 +18654,7 @@
         "value": "The Inlaks Scholarship",
         "evidence_text": "# The Inlaks Scholarship",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:heading"
       },
       {
@@ -18530,7 +18662,7 @@
         "value": "The applicant must be an Indian passport holder who is resident in India at the time ofapplication. The applicant must be born on or after 1st January 1996. The applicant must hold a degree from a recognised university in India. If you are in the final year of graduation and awaiting results, you are eligible to apply. Applicants who hold an undergraduate degree from a recognised university abroad must have resided continuously, been employed, or have been studying in India for atleast two years after their under graduation, to be eligible to apply. The Applicant must have the following required minimum percentage/grade in both Bachelors and Masters degree (if applicable) a. For Social Sciences, Humanities, Law, Fine Arts, Architecture and related subjects, applicants must have a minimum academic grade of 65%, CGPA 6.8/10, or GPA 2.6/4 from a recognized university/institution. b. For Mathematics, Sciences, Environment and related subjects, candidates must have a minimum academic grade of 70%, CGPA 7.2/10, or GPA 3/4 from a recognized university/institution. It is essential to have prior admission to the institution and course chosen at the time of the application. The Foundation will not consider applicants without evidence of admission. An applicant may apply with either a conditional or an unconditional offer letter. If an applicant applies with a conditional offer letter and is shortlisted for the final interview, all conditions stated in the offer letter must be fulfilled",
         "evidence_text": "The applicant must be an Indian passport holder who is resident in India at the time ofapplication.\nThe applicant must be born on or after 1st January 1996.\nThe applicant must hold a degree from a recognised university in India. If you are in the final year of graduation and awaiting results, you are eligible to apply.\nApplicants who hold an undergraduate degree from a recognised university abroad\nmust have resided continuously, been employed, or have been studying in India for atleast two years after their under graduation, to be eligible to apply.\nThe Applicant must have the following required minimum percentage/grade in both\nBachelors and Masters degree (if applicable)\na. For Social Sciences, Humanities, Law, Fine Arts, Architecture and related subjects, applicants must have a minimum academic grade of 65%, CGPA 6.8/10, or GPA 2.6/4 from a recognized university/institution.\nb. For Mathematics, Sciences, Environment and related subjects, candidates must have a minimum academic grade of 70%, CGPA 7.2/10, or GPA 3/4 from a recognized university/institution.\nIt is essential to have prior admission to the institution and course chosen at the time of the application. The Foundation will not consider applicants without evidence of admission. An applicant may apply with either a conditional or an unconditional offer letter. If an applicant applies with a conditional offer letter and is shortlisted for the final interview, all conditions stated in the offer letter must be fulfilled",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:section"
       },
       {
@@ -18538,7 +18670,7 @@
         "value": "a. For Social Sciences, Humanities, Law, Fine Arts, Architecture and related subjects, applicants must have a minimum academic grade of 65%, CGPA 6.8/10, or GPA 2.6/4 from a recognized university/institution. / b. For Mathematics, Sciences, Environment and related subjects, candidates must have a minimum academic grade of 70%, CGPA 7.2/10, or GPA 3/4 from a recognized university/institution.",
         "evidence_text": "a. For Social Sciences, Humanities, Law, Fine Arts, Architecture and related subjects, applicants must have a minimum academic grade of 65%, CGPA 6.8/10, or GPA 2.6/4 from a recognized university/institution.",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:academic"
       },
       {
@@ -18546,7 +18678,7 @@
         "value": "a. For Social Sciences, Humanities, Law, Fine Arts, Architecture and related subjects, applicants must have a minimum academic grade of 65%, CGPA 6.8/10, or GPA 2.6/4 from a recognized university/institution. / b. For Mathematics, Sciences, Environment and related subjects, candidates must have a minimum academic grade of 70%, CGPA 7.2/10, or GPA 3/4 from a recognized university/institution.",
         "evidence_text": "b. For Mathematics, Sciences, Environment and related subjects, candidates must have a minimum academic grade of 70%, CGPA 7.2/10, or GPA 3/4 from a recognized university/institution.",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:academic"
       },
       {
@@ -18554,7 +18686,7 @@
         "value": "The applicant must be born on or after 1st January 1996.",
         "evidence_text": "The applicant must be born on or after 1st January 1996.",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:age"
       },
       {
@@ -18562,7 +18694,7 @@
         "value": "The applicant must hold a degree from a recognised university in India. If you are in the final year of graduation and awaiting results, you are eligible to apply. / Applicants who hold an undergraduate degree from a recognised university abroad",
         "evidence_text": "The applicant must hold a degree from a recognised university in India. If you are in the final year of graduation and awaiting results, you are eligible to apply.",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:institution"
       },
       {
@@ -18570,7 +18702,7 @@
         "value": "The applicant must hold a degree from a recognised university in India. If you are in the final year of graduation and awaiting results, you are eligible to apply. / Applicants who hold an undergraduate degree from a recognised university abroad",
         "evidence_text": "Applicants who hold an undergraduate degree from a recognised university abroad",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:institution"
       },
       {
@@ -18578,7 +18710,7 @@
         "value": "Undergraduate, Postgraduate",
         "evidence_text": "Applicants who hold an undergraduate degree from a recognised university abroad",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:level-keywords"
       },
       {
@@ -18586,7 +18718,7 @@
         "value": "Undergraduate, Postgraduate",
         "evidence_text": "Bachelors and Masters degree (if applicable)",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:level-keywords"
       },
       {
@@ -18594,7 +18726,7 @@
         "value": "2026-04-30",
         "evidence_text": "Candidates who do not receive any communication from the Foundation by 30 th April 2026 must assume that their applications have not been successful and not moved to the next round.",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:date-label"
       },
       {
@@ -18602,7 +18734,7 @@
         "value": "Applications Closed",
         "evidence_text": "## Applications Closed",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:status-statement"
       },
       {
@@ -18610,7 +18742,7 @@
         "value": "2026-27",
         "evidence_text": "Applicants who have received a deferred offer of admission must have a valid offer for the academic year 2026-27 to be eligible for the 2026 scholarships.",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:academic-year"
       },
       {
@@ -18618,7 +18750,7 @@
         "value": "An independent, Inlaks Selection Committee is appointed to select successful applications for scholarships. Applicants are assessed on not only their past and present achievements but also on their future potential. Candidates applying for scholarships in art and design (fine/performing arts) will be primarily assessed on their portfolios.",
         "evidence_text": "An independent, Inlaks Selection Committee is appointed to select successful applications for scholarships.",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:section"
       },
       {
@@ -18626,7 +18758,7 @@
         "value": "An independent, Inlaks Selection Committee is appointed to select successful applications for scholarships. Applicants are assessed on not only their past and present achievements but also on their future potential. Candidates applying for scholarships in art and design (fine/performing arts) will be primarily assessed on their portfolios.",
         "evidence_text": "Applicants are assessed on not only their past and present achievements but also on their future potential. Candidates applying for scholarships in art and design (fine/performing arts) will be primarily assessed on their portfolios.",
         "source_url": "https://inlaksfoundation.org/opportunities/scholarship/",
-        "snapshot_id": 125,
+        "snapshot_id": 1552,
         "method": "rule:section"
       }
     ],
@@ -18714,7 +18846,7 @@
     "academic_year": "Not specified",
     "status_statement": "The application portal is open.",
     "lifecycle_status": "EXPIRED",
-    "status_reason": "Closing date 2024-10-21 has passed",
+    "status_reason": "Could not re-verify in run 37: HTTP 403",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 76.0,
     "score_breakdown": [
@@ -18764,8 +18896,8 @@
     "first_seen": "2026-11-11T22:00:40+00:00",
     "last_seen": "2026-12-15T21:15:41+00:00",
     "last_verified": "2026-12-15T21:15:41+00:00",
-    "last_changed": "2026-12-14T16:37:44+00:00",
-    "consecutive_failures": 0,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 1,
     "current_snapshot_id": 271,
     "discovered_via": "sitemap",
     "evidence": [
@@ -18991,6 +19123,17 @@
         "source_url": "https://www.daad.in/en/study-research-in-germany/studying-in-germany/phd-studies/bi-nationally-supervised-doctoral-degree-scholarship/",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www.daad.in/en/study-research-in-germany/studying-in-germany/phd-studies/bi-nationally-supervised-doctoral-degree-scholarship/",
+        "new_value": null,
+        "source_url": "https://www.daad.in/en/study-research-in-germany/studying-in-germany/phd-studies/bi-nationally-supervised-doctoral-degree-scholarship/",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -19027,7 +19170,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 76.0,
     "score_breakdown": [
@@ -19075,8 +19218,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -19268,8 +19411,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 373,
@@ -19557,8 +19700,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 371,
@@ -19810,7 +19953,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 76.0,
     "score_breakdown": [
@@ -19858,8 +20001,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -19956,7 +20099,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (16 days left)",
+    "status_reason": "Closes on 2026-12-31 (15 days left)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 76.0,
     "score_breakdown": [
@@ -20004,8 +20147,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:34+00:00",
+    "last_verified": "2026-12-16T13:21:34+00:00",
     "last_changed": "2026-12-01T18:22:21+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1527,
@@ -20106,7 +20249,7 @@
     "academic_year": "2023-24",
     "status_statement": "Advertisement: Applications are invited for Post Graduate (GATE/ GPAT) Scholarship",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 35 consecutive runs (ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes/PG-Scholarship-Scheme (Caused by New)",
+    "status_reason": "Official source unreachable for 36 consecutive runs (ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes/PG-Scholarship-Scheme (Caused by New)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 75.0,
     "score_breakdown": [
@@ -20156,8 +20299,8 @@
     "first_seen": "2026-11-11T21:21:17+00:00",
     "last_seen": "2026-11-11T21:21:17+00:00",
     "last_verified": "2025-10-01",
-    "last_changed": "2026-12-15T21:15:44+00:00",
-    "consecutive_failures": 35,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 36,
     "current_snapshot_id": 71,
     "discovered_via": "link",
     "evidence": [
@@ -20641,6 +20784,17 @@
         "source_url": "https://aicte-india.org/schemes/students-development-schemes/PG-Scholarship-Scheme",
         "old_evidence": null,
         "new_evidence": "ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes/PG-Scholarship-Scheme (Caused by New"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://aicte-india.org/schemes/students-development-schemes/PG-Scholarship-Scheme",
+        "new_value": null,
+        "source_url": "https://aicte-india.org/schemes/students-development-schemes/PG-Scholarship-Scheme",
+        "old_evidence": null,
+        "new_evidence": "ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes/PG-Scholarship-Scheme (Caused by New"
       }
     ]
   },
@@ -20730,11 +20884,11 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-15T21:15:36+00:00",
-    "last_verified": "2026-12-15T21:15:36+00:00",
+    "last_seen": "2026-12-16T13:21:25+00:00",
+    "last_verified": "2026-12-16T13:21:25+00:00",
     "last_changed": "2026-11-11T22:00:34+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1524,
+    "current_snapshot_id": 1551,
     "discovered_via": "seed",
     "evidence": [
       {
@@ -20742,7 +20896,7 @@
         "value": "Reliance Foundation Scholarships",
         "evidence_text": "Reliance Foundation Scholarships",
         "source_url": "https://www.reliancefoundation.org/media/media-release/Reliance_Foundation_Scholarships_2026-27",
-        "snapshot_id": 1524,
+        "snapshot_id": 1551,
         "method": "page-meta:title"
       },
       {
@@ -20750,7 +20904,7 @@
         "value": "Reliance Foundation",
         "evidence_text": "Reliance Foundation’s Prestigious Scholarships Open For A...",
         "source_url": "https://www.reliancefoundation.org/media/media-release/Reliance_Foundation_Scholarships_2026-27",
-        "snapshot_id": 1524,
+        "snapshot_id": 1551,
         "method": "rule:provider-org-mention"
       },
       {
@@ -20758,7 +20912,7 @@
         "value": "Applications invited from first-year undergraduate and postgraduate students enrolled in full-time degree programmes across India",
         "evidence_text": "- Applications invited from first-year undergraduate and postgraduate students enrolled in full-time degree programmes across India",
         "source_url": "https://www.reliancefoundation.org/media/media-release/Reliance_Foundation_Scholarships_2026-27",
-        "snapshot_id": 1524,
+        "snapshot_id": 1551,
         "method": "rule:institution"
       },
       {
@@ -20766,7 +20920,7 @@
         "value": "Undergraduate, Postgraduate",
         "evidence_text": "## Reliance Foundation’s prestigious Scholarships open for applications: to award 5,100 first-year UG & PG students",
         "source_url": "https://www.reliancefoundation.org/media/media-release/Reliance_Foundation_Scholarships_2026-27",
-        "snapshot_id": 1524,
+        "snapshot_id": 1551,
         "method": "rule:level-keywords"
       },
       {
@@ -20774,7 +20928,7 @@
         "value": "2026-27",
         "evidence_text": "- 5,000 Undergraduate Scholarships and 100 Postgraduate Scholarships to be awarded for the academic year 2026–27",
         "source_url": "https://www.reliancefoundation.org/media/media-release/Reliance_Foundation_Scholarships_2026-27",
-        "snapshot_id": 1524,
+        "snapshot_id": 1551,
         "method": "rule:academic-year"
       },
       {
@@ -20782,7 +20936,7 @@
         "value": "Online",
         "evidence_text": "In addition to the grants, the Reliance Foundation Scholarships provide a holistic development journey with mentorship, leadership development programmes, networking opportunities, interactions with industry experts and a vibrant scholar community to build skills, confidence and perspective to create meaningful impact. Eligible students can apply online through https://scholarships.reliancefoundation.org/ . The undergraduate selection process includes an aptitude assessment and financial background, while postgraduate applicants will be assessed through academic merit, aptitude and other selection parameters. There is no fee at any stage of the application process.",
         "source_url": "https://www.reliancefoundation.org/media/media-release/Reliance_Foundation_Scholarships_2026-27",
-        "snapshot_id": 1524,
+        "snapshot_id": 1551,
         "method": "rule:application-mode"
       }
     ],
@@ -20870,7 +21024,7 @@
     "academic_year": "2019-20",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 33 consecutive runs ()",
+    "status_reason": "Official source unreachable for 34 consecutive runs ()",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 74.0,
     "score_breakdown": [
@@ -20920,8 +21074,8 @@
     "first_seen": "2026-11-11T22:00:41+00:00",
     "last_seen": "2026-11-11T22:16:51+00:00",
     "last_verified": "2026-11-11T22:16:51+00:00",
-    "last_changed": "2026-12-15T21:15:44+00:00",
-    "consecutive_failures": 33,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 34,
     "current_snapshot_id": 405,
     "discovered_via": "link",
     "evidence": [
@@ -21407,6 +21561,17 @@
         "source_url": "https://www.jnu.ac.in/content/fox-intl-fellowship",
         "old_evidence": null,
         "new_evidence": ""
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www.jnu.ac.in/content/fox-intl-fellowship",
+        "new_value": null,
+        "source_url": "https://www.jnu.ac.in/content/fox-intl-fellowship",
+        "old_evidence": null,
+        "new_evidence": ""
       }
     ]
   },
@@ -21495,8 +21660,8 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-15T21:15:38+00:00",
-    "last_verified": "2026-12-15T21:15:38+00:00",
+    "last_seen": "2026-12-16T13:21:29+00:00",
+    "last_verified": "2026-12-16T13:21:29+00:00",
     "last_changed": "2026-11-11T22:00:36+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 124,
@@ -21666,8 +21831,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 375,
@@ -21935,8 +22100,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 392,
@@ -22112,7 +22277,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 33 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 34 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 73.0,
     "score_breakdown": [
@@ -22162,8 +22327,8 @@
     "first_seen": "2026-11-11T22:00:41+00:00",
     "last_seen": "2026-11-11T22:16:52+00:00",
     "last_verified": "2026-11-11T22:16:52+00:00",
-    "last_changed": "2026-12-15T21:15:44+00:00",
-    "consecutive_failures": 33,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 34,
     "current_snapshot_id": 553,
     "discovered_via": "link",
     "evidence": [
@@ -22601,6 +22766,17 @@
         "source_url": "https://pdf.aicte.gov.in/",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://pdf.aicte.gov.in/",
+        "new_value": null,
+        "source_url": "https://pdf.aicte.gov.in/",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -22690,8 +22866,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:41+00:00",
-    "last_verified": "2026-12-15T21:15:41+00:00",
+    "last_seen": "2026-12-16T13:21:31+00:00",
+    "last_verified": "2026-12-16T13:21:31+00:00",
     "last_changed": "2026-11-11T22:00:40+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 300,
@@ -23223,11 +23399,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:38+00:00",
-    "last_seen": "2026-12-15T21:15:40+00:00",
-    "last_verified": "2026-12-15T21:15:40+00:00",
+    "last_seen": "2026-12-16T13:21:31+00:00",
+    "last_verified": "2026-12-16T13:21:31+00:00",
     "last_changed": "2026-11-11T22:00:38+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1525,
+    "current_snapshot_id": 1553,
     "discovered_via": "sitemap",
     "evidence": [
       {
@@ -23235,7 +23411,7 @@
         "value": "Reliance Foundation UG Scholarships 2023",
         "evidence_text": "Reliance Foundation UG Scholarships 2023",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1525,
+        "snapshot_id": 1553,
         "method": "page-meta:title"
       },
       {
@@ -23243,7 +23419,7 @@
         "value": "Reliance Foundation",
         "evidence_text": "Open For Applications: 5,000 Reliance Foundation Scholars...",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1525,
+        "snapshot_id": 1553,
         "method": "rule:provider-org-mention"
       },
       {
@@ -23251,7 +23427,7 @@
         "value": "Since 1996, through the Dhirubhai Ambani Scholarships and Reliance Foundation Scholarships, Reliance has supported undergraduate scholarships for more than 18,000 young people, over half of them being women and nearly 2,800 people with disabilities. Many scholars have studied at premier institutes and have gone on to occupy leadership positions in their communities and organisations in India and abroad.",
         "evidence_text": "Since 1996, through the Dhirubhai Ambani Scholarships and Reliance Foundation Scholarships, Reliance has supported undergraduate scholarships for more than 18,000 young people, over half of them being women and nearly 2,800 people with disabilities. Many scholars have studied at premier institutes and have gone on to occupy leadership positions in their communities and organisations in India and abroad.",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1525,
+        "snapshot_id": 1553,
         "method": "rule:disability"
       },
       {
@@ -23259,7 +23435,7 @@
         "value": "Undergraduate",
         "evidence_text": "## Open for applications: 5,000 Reliance Foundation Scholarships for first year undergraduate students",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1525,
+        "snapshot_id": 1553,
         "method": "rule:level-keywords"
       },
       {
@@ -23267,7 +23443,7 @@
         "value": "2023-10-15",
         "evidence_text": "The Reliance Foundation Scholarships programme, one of India’s largest, inclusive and diverse scholarships initiatives for higher education, has opened applications to award 5,000 undergraduate scholarships for the academic year 2023-24. Applications are open until 15 October 2023 to all first-year regular undergraduate students across all branches of study.",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1525,
+        "snapshot_id": 1553,
         "method": "rule:date-label"
       },
       {
@@ -23275,7 +23451,7 @@
         "value": "The Reliance Foundation Scholarships programme, one of India’s largest, inclusive and diverse scholarships initiatives for higher education, has opened applications to award 5,000 undergraduate scholarships for the academic year 2023-24. Applications are open until 15 October 2023 to all first-year ",
         "evidence_text": "The Reliance Foundation Scholarships programme, one of India’s largest, inclusive and diverse scholarships initiatives for higher education, has opened applications to award 5,000 undergraduate scholarships for the academic year 2023-24. Applications are open until 15 October 2023 to all first-year regular undergraduate students across all branches of study.",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1525,
+        "snapshot_id": 1553,
         "method": "rule:status-statement"
       },
       {
@@ -23283,7 +23459,7 @@
         "value": "2023-24",
         "evidence_text": "The Reliance Foundation Scholarships programme, one of India’s largest, inclusive and diverse scholarships initiatives for higher education, has opened applications to award 5,000 undergraduate scholarships for the academic year 2023-24. Applications are open until 15 October 2023 to all first-year regular undergraduate students across all branches of study.",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1525,
+        "snapshot_id": 1553,
         "method": "rule:academic-year"
       }
     ],
@@ -23684,8 +23860,8 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-15T21:15:38+00:00",
-    "last_verified": "2026-12-15T21:15:38+00:00",
+    "last_seen": "2026-12-16T13:21:29+00:00",
+    "last_verified": "2026-12-16T13:21:29+00:00",
     "last_changed": "2026-11-11T22:00:37+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1173,
@@ -23894,8 +24070,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 552,
@@ -24226,8 +24402,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 372,
@@ -24488,8 +24664,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-11T22:00:40+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 399,
@@ -24700,7 +24876,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 33 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 34 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 67.0,
     "score_breakdown": [
@@ -24750,8 +24926,8 @@
     "first_seen": "2026-11-11T22:00:41+00:00",
     "last_seen": "2026-11-11T22:16:52+00:00",
     "last_verified": "2026-11-11T22:16:52+00:00",
-    "last_changed": "2026-12-15T21:15:44+00:00",
-    "consecutive_failures": 33,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 34,
     "current_snapshot_id": 553,
     "discovered_via": "link",
     "evidence": [
@@ -25173,6 +25349,17 @@
         "source_url": "https://pdf.aicte.gov.in/",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://pdf.aicte.gov.in/",
+        "new_value": null,
+        "source_url": "https://pdf.aicte.gov.in/",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -25213,7 +25400,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 35 consecutive runs (ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes (Caused by NewConnectionError(\"HTTPS)",
+    "status_reason": "Official source unreachable for 36 consecutive runs (ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes (Caused by NewConnectionError(\"HTTPS)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 67.0,
     "score_breakdown": [
@@ -25263,8 +25450,8 @@
     "first_seen": "2026-11-11T21:21:17+00:00",
     "last_seen": "2026-11-11T21:21:17+00:00",
     "last_verified": "2025-10-01",
-    "last_changed": "2026-12-15T21:15:44+00:00",
-    "consecutive_failures": 35,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 36,
     "current_snapshot_id": 2,
     "discovered_via": "seed",
     "evidence": [
@@ -25748,6 +25935,17 @@
         "source_url": "https://aicte-india.org/schemes/students-development-schemes",
         "old_evidence": null,
         "new_evidence": "ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes (Caused by NewConnectionError(\"HTTPS"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://aicte-india.org/schemes/students-development-schemes",
+        "new_value": null,
+        "source_url": "https://aicte-india.org/schemes/students-development-schemes",
+        "old_evidence": null,
+        "new_evidence": "ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes (Caused by NewConnectionError(\"HTTPS"
       }
     ]
   },
@@ -25786,7 +25984,7 @@
     "academic_year": "Not specified",
     "status_statement": "The access to the DAAD portal opens at least 6 weeks before the application deadline.",
     "lifecycle_status": "ACTIVE",
-    "status_reason": "Source states: \"The access to the DAAD portal opens at least 6 weeks before the application deadline.\" (no closing date published)",
+    "status_reason": "Could not re-verify in run 37: HTTP 403",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 67.0,
     "score_breakdown": [
@@ -25836,8 +26034,8 @@
     "first_seen": "2026-11-11T22:00:40+00:00",
     "last_seen": "2026-12-15T21:15:41+00:00",
     "last_verified": "2026-12-15T21:15:41+00:00",
-    "last_changed": "2026-12-14T16:37:44+00:00",
-    "consecutive_failures": 0,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 1,
     "current_snapshot_id": 1526,
     "discovered_via": "link",
     "evidence": [
@@ -26103,6 +26301,17 @@
         "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?detail=50015492",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?detail=50015492",
+        "new_value": null,
+        "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?detail=50015492",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -26144,7 +26353,7 @@
     "academic_year": "2019-20",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 33 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 34 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 67.0,
     "score_breakdown": [
@@ -26194,8 +26403,8 @@
     "first_seen": "2026-11-11T21:21:17+00:00",
     "last_seen": "2026-11-11T22:16:44+00:00",
     "last_verified": "2026-11-11T22:16:44+00:00",
-    "last_changed": "2026-12-15T21:15:44+00:00",
-    "consecutive_failures": 33,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 34,
     "current_snapshot_id": 481,
     "discovered_via": "seed",
     "evidence": [
@@ -26715,6 +26924,17 @@
         "source_url": "https://www.aicte.gov.in/opportunities/students/overview",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www.aicte.gov.in/opportunities/students/overview",
+        "new_value": null,
+        "source_url": "https://www.aicte.gov.in/opportunities/students/overview",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -27144,8 +27364,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:41+00:00",
-    "last_verified": "2026-12-15T21:15:41+00:00",
+    "last_seen": "2026-12-16T13:21:31+00:00",
+    "last_verified": "2026-12-16T13:21:31+00:00",
     "last_changed": "2026-11-11T22:00:40+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 213,
@@ -27315,8 +27535,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-15T21:15:41+00:00",
-    "last_verified": "2026-12-15T21:15:41+00:00",
+    "last_seen": "2026-12-16T13:21:31+00:00",
+    "last_verified": "2026-12-16T13:21:31+00:00",
     "last_changed": "2026-11-11T22:00:40+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 334,
@@ -27422,7 +27642,7 @@
     "academic_year": "2018-19",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 35 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 36 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 59.0,
     "score_breakdown": [
@@ -27472,8 +27692,8 @@
     "first_seen": "2026-11-11T21:21:17+00:00",
     "last_seen": "2026-11-11T21:21:17+00:00",
     "last_verified": "2025-10-01",
-    "last_changed": "2026-12-15T21:15:44+00:00",
-    "consecutive_failures": 35,
+    "last_changed": "2026-12-16T13:21:35+00:00",
+    "consecutive_failures": 36,
     "current_snapshot_id": 21,
     "discovered_via": "seed",
     "evidence": [
@@ -27933,6 +28153,17 @@
         "source_url": "https://www.pmrf.in/",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2026-12-16T13:21:35+00:00",
+        "run_id": 37,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www.pmrf.in/",
+        "new_value": null,
+        "source_url": "https://www.pmrf.in/",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -28021,8 +28252,8 @@
       }
     ],
     "first_seen": "2026-11-12T09:19:26+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-11-12T09:19:26+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 633,
@@ -28156,8 +28387,8 @@
       }
     ],
     "first_seen": "2026-11-13T09:09:25+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-11-13T09:09:25+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 644,
@@ -28288,8 +28519,8 @@
       }
     ],
     "first_seen": "2026-12-04T02:54:43+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-12-04T02:54:43+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1264,
@@ -28439,8 +28670,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:41+00:00",
-    "last_seen": "2026-12-15T21:15:42+00:00",
-    "last_verified": "2026-12-15T21:15:42+00:00",
+    "last_seen": "2026-12-16T13:21:33+00:00",
+    "last_verified": "2026-12-16T13:21:33+00:00",
     "last_changed": "2026-11-12T09:19:26+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 631,
@@ -28621,8 +28852,8 @@
       }
     ],
     "first_seen": "2026-11-12T09:19:26+00:00",
-    "last_seen": "2026-12-15T21:15:44+00:00",
-    "last_verified": "2026-12-15T21:15:44+00:00",
+    "last_seen": "2026-12-16T13:21:35+00:00",
+    "last_verified": "2026-12-16T13:21:35+00:00",
     "last_changed": "2026-11-12T09:19:26+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 632,
