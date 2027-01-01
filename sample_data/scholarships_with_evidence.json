@@ -35,9 +35,9 @@
     "selection_process": "1) The selection of candidate will be carried out solely on the basis of merit of qualifying examination to peruse the Technical Degree course from any of the AICTE approved institutions i.e. in First year or Second year (through lateral entry only) on the basis of percentage of marks obtained in the 10+2/ equivalent examination. 2) State/ UT wise merit list will be prepared as per number of scholarships allotted in the",
     "renewal_requirements": "1) The scholarship will be renewed for the next year of study on receipt of renewal",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -85,11 +85,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -97,7 +97,7 @@
         "value": "AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma) (Merit Based Scheme)",
         "evidence_text": "## AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -105,7 +105,7 @@
         "value": "AICTE",
         "evidence_text": "## AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:provider-acronym"
       },
       {
@@ -113,7 +113,7 @@
         "value": "Diploma/ITI/Polytechnic",
         "evidence_text": "## AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:level-keywords"
       },
       {
@@ -121,15 +121,15 @@
         "value": "Female students only",
         "evidence_text": "## AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:gender(name)"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -137,15 +137,23 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -275,6 +283,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -314,9 +344,9 @@
     "selection_process": "10) Provisional list of shortlisted candidates will be uploaded on the AICTE web portal. In case, / within a month. No query regarding merit list will be entertained after one-month duration",
     "renewal_requirements": "1) The scholarship will be renewed for the next year of study on receipt of renewal through National Scholarship Portal by submitting passing certificate/ marksheet along with letter from the Head of the Institution on the online portal. 2) Student failing to get promoted to the next class/ level would forfeit the scholarship.",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -364,11 +394,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -376,7 +406,7 @@
         "value": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma) (Welfare Based Scheme)",
         "evidence_text": "## AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma) (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -384,7 +414,7 @@
         "value": "AICTE",
         "evidence_text": "## AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma) (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:provider-acronym"
       },
       {
@@ -392,15 +422,15 @@
         "value": "Diploma/ITI/Polytechnic",
         "evidence_text": "## AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma) (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:level-keywords"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -408,15 +438,23 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -562,6 +600,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -601,9 +661,9 @@
     "selection_process": "11) Provisional list of shortlisted candidates will be uploaded on the AICTE web portal. In case, candidate / regarding merit list will be entertained after one-month duration from the date of publishing of merit list",
     "renewal_requirements": "1) The scholarship will be renewed for the next year of study on receipt of renewal through National Scholarship Portal (NSP) by submitting promotion certificate along with bonafide certificate from the Head of the Institution on the NSP portal. 2) Student failing to get promoted to the next class/ level or those who are not applying in time for the scholarship, would forfeit the scholarship.",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -651,11 +711,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -663,7 +723,7 @@
         "value": "AICTE - Swanath Scholarship Scheme (Technical Diploma) (Welfare Based Scheme)",
         "evidence_text": "## AICTE - Swanath Scholarship Scheme (Technical Diploma) (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -671,7 +731,7 @@
         "value": "AICTE",
         "evidence_text": "## AICTE - Swanath Scholarship Scheme (Technical Diploma) (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:provider-acronym"
       },
       {
@@ -679,15 +739,15 @@
         "value": "Diploma/ITI/Polytechnic",
         "evidence_text": "## AICTE - Swanath Scholarship Scheme (Technical Diploma) (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:level-keywords"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -695,15 +755,23 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -873,6 +941,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -967,11 +1057,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
     "last_changed": "2026-12-12T16:28:00+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -979,7 +1069,7 @@
         "value": "Central Sector Scholarship Of Top Class Education For SC Students (Merit Based Scheme)",
         "evidence_text": "## Central Sector Scholarship Of Top Class Education For SC Students (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -987,7 +1077,7 @@
         "value": "SC",
         "evidence_text": "## Central Sector Scholarship Of Top Class Education For SC Students (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:category"
       },
       {
@@ -995,7 +1085,7 @@
         "value": "2026-12-11",
         "evidence_text": "Student Application Closed on : 11-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -1003,7 +1093,7 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -1011,7 +1101,7 @@
         "value": "Student Application Closed on : 11-12-2026",
         "evidence_text": "Student Application Closed on : 11-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:status-statement"
       },
       {
@@ -1019,7 +1109,7 @@
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -1296,11 +1386,11 @@
     "application_mode": "Online",
     "documents_required": "Not specified",
     "selection_process": "5.3 The scholarship is purely on merit basis. The merit list will be prepared exclusively on / 5.3 The scholarship is purely on merit basis. The merit list will be prepared exclusively on",
-    "renewal_requirements": "Scheme Open from (for Renewal): 15-07-2026 / Student Application Open till (for Renewal): 31-12-2026",
+    "renewal_requirements": "Scheme Open from (for Renewal): 15-07-2026 / Defective Application Verification Open till (for Renewal):15-01-2027",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -1348,11 +1438,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -1360,7 +1450,7 @@
         "value": "Financial Support To The Students Of NER For Higher Professional Courses(NEC Merit Scholarship) (Merit Based Scheme)",
         "evidence_text": "## Financial Support To The Students Of NER For Higher Professional Courses(NEC Merit Scholarship) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -1368,7 +1458,7 @@
         "value": "Financial Support To The Students Of NER For Higher Professional Courses(NEC Merit Scholarship) (Merit Based Scheme)",
         "evidence_text": "## Financial Support To The Students Of NER For Higher Professional Courses(NEC Merit Scholarship) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:course"
       },
       {
@@ -1376,15 +1466,15 @@
         "value": "Undergraduate",
         "evidence_text": "## Financial Support To The Students Of NER For Higher Professional Courses(NEC Merit Scholarship) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:level-keywords"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till (for Renewal): 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -1392,23 +1482,31 @@
         "value": "2026-07-15",
         "evidence_text": "Scheme Open from (for Renewal): 15-07-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
+      },
+      {
         "field": "renewal_requirements",
-        "value": "Scheme Open from (for Renewal): 15-07-2026 / Student Application Open till (for Renewal): 31-12-2026",
+        "value": "Scheme Open from (for Renewal): 15-07-2026 / Defective Application Verification Open till (for Renewal):15-01-2027",
         "evidence_text": "Scheme Open from (for Renewal): 15-07-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:renewal"
       },
       {
         "field": "renewal_requirements",
-        "value": "Scheme Open from (for Renewal): 15-07-2026 / Student Application Open till (for Renewal): 31-12-2026",
-        "evidence_text": "Student Application Open till (for Renewal): 31-12-2026",
+        "value": "Scheme Open from (for Renewal): 15-07-2026 / Defective Application Verification Open till (for Renewal):15-01-2027",
+        "evidence_text": "Defective Application Verification Open till (for Renewal):15-01-2027",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:renewal"
       },
       {
@@ -1416,7 +1514,7 @@
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -1622,6 +1720,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till (for Renewal): 30-11-2026",
         "new_evidence": "Student Application Open till (for Renewal): 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -1661,9 +1781,9 @@
     "selection_process": "Not specified",
     "renewal_requirements": "(I) Scholarship granted under the scheme will be kept renewed during the period of first / (II) The scholarship will be renewed for the next year of study on successful",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -1711,11 +1831,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -1723,15 +1843,15 @@
         "value": "Ishan Uday Special Scholarship Scheme For NER (Merit Based Scheme)",
         "evidence_text": "## Ishan Uday Special Scholarship Scheme For NER (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -1739,15 +1859,23 @@
         "value": "2026-09-16",
         "evidence_text": "Scheme Open from : 16-09-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -1869,6 +1997,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -1960,8 +2110,8 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-31T08:47:31+00:00",
-    "last_verified": "2026-12-31T08:47:31+00:00",
+    "last_seen": "2027-01-01T09:17:02+00:00",
+    "last_verified": "2027-01-01T09:17:02+00:00",
     "last_changed": "2026-12-16T13:21:25+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1703,
@@ -2459,8 +2609,8 @@
       }
     ],
     "first_seen": "2026-12-24T08:14:23+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
     "last_changed": "2026-12-24T08:14:23+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1720,
@@ -2716,9 +2866,9 @@
     "selection_process": "(v) SELECTION PROCEDURE: The selection shall be made strictly as per the",
     "renewal_requirements": "(I) Scholarship granted under the scheme will be kept renewed during the period / (II) The scholarship will be renewed for the next year of study on successful",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -2766,11 +2916,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -2778,7 +2928,7 @@
         "value": "National Scholarship For Post Graduate Studies (Merit Based Scheme)",
         "evidence_text": "## National Scholarship For Post Graduate Studies (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -2786,15 +2936,15 @@
         "value": "Postgraduate",
         "evidence_text": "## National Scholarship For Post Graduate Studies (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:level-keywords"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -2802,15 +2952,23 @@
         "value": "2026-09-16",
         "evidence_text": "Scheme Open from : 16-09-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -2924,6 +3082,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -2965,9 +3145,9 @@
     "selection_process": "(vii) Merit list will be prepared for HSC and Lateral Entry students and the same shall be displayed / on the last date, after that no change would be allowed in order of preference. The merit list will",
     "renewal_requirements": "The scholarships granted under the scheme are renewed in subsequent classes subject to good / scholarship and the scholarship would not be renewed for the subsequent years. If a scholar unable",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -3015,11 +3195,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -3027,15 +3207,15 @@
         "value": "PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh (Merit Based Scheme)",
         "evidence_text": "## PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -3043,15 +3223,23 @@
         "value": "2026-10-22",
         "evidence_text": "Scheme Open from : 22-10-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -3253,6 +3441,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -3348,11 +3558,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
     "last_changed": "2026-12-12T16:28:00+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -3360,7 +3570,7 @@
         "value": "PM YASASVI Central Sector Scheme Of Top Class Education In College For OBC, EBC And DNT Students (Merit Based Scheme)",
         "evidence_text": "## PM YASASVI Central Sector Scheme Of Top Class Education In College For OBC, EBC And DNT Students (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -3368,7 +3578,7 @@
         "value": "OBC, EBC, DNT",
         "evidence_text": "## PM YASASVI Central Sector Scheme Of Top Class Education In College For OBC, EBC And DNT Students (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:category"
       },
       {
@@ -3376,7 +3586,7 @@
         "value": "2026-12-11",
         "evidence_text": "Student Application Closed on : 11-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -3384,7 +3594,7 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -3392,7 +3602,7 @@
         "value": "Student Application Closed on : 11-12-2026",
         "evidence_text": "Student Application Closed on : 11-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:status-statement"
       },
       {
@@ -3400,7 +3610,7 @@
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -3648,9 +3858,9 @@
     "selection_process": "class exams shall be shortlisted by a committee Chaired by the Joint Secretary (BC) in the / The shortlisted School should have Aadhaar Based Attendance System that can be",
     "renewal_requirements": "Not specified",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -3698,11 +3908,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-11T17:27:24+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -3710,7 +3920,7 @@
         "value": "PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students (Merit Based Scheme)",
         "evidence_text": "## PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -3718,15 +3928,15 @@
         "value": "OBC, EBC, DNT",
         "evidence_text": "## PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:category"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -3734,15 +3944,23 @@
         "value": "2026-10-22",
         "evidence_text": "Scheme Open from : 22-10-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -3884,6 +4102,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": null,
         "new_evidence": null
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -3927,9 +4167,9 @@
     "selection_process": "Not specified",
     "renewal_requirements": "viii. For renewal of scholarship in each year of study, besides getting at least 50% marks in the Annual Examination, maintenance of adequate attendance of at least 75%, will also be the criteria. Complaints against the student regarding any in disciplined or criminal behaviour including any complaints of having indulged in ragging, will lead to forfeiture of scholarship; ix. Beneficiaries/ Applicants under the scheme must apply online in the National Scholarships Portal",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "VERIFIED",
     "confidence": 100.0,
     "score_breakdown": [
@@ -3977,11 +4217,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -3989,15 +4229,15 @@
         "value": "PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)",
         "evidence_text": "## PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -4005,15 +4245,23 @@
         "value": "2026-06-02",
         "evidence_text": "Scheme Open from : 02-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -4284,6 +4532,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -4373,8 +4643,8 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-31T08:47:32+00:00",
-    "last_verified": "2026-12-31T08:47:32+00:00",
+    "last_seen": "2027-01-01T09:17:04+00:00",
+    "last_verified": "2027-01-01T09:17:04+00:00",
     "last_changed": "2026-12-24T08:14:16+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 123,
@@ -4616,8 +4886,8 @@
     "academic_year": "2026-27",
     "status_statement": "Not specified",
     "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
-    "verification_status": "VERIFIED",
+    "status_reason": "Page still mentions the scholarship but its details could not be re-extracted",
+    "verification_status": "REVIEW_REQUIRED",
     "confidence": 100.0,
     "score_breakdown": [
       {
@@ -4666,7 +4936,7 @@
     "first_seen": "2026-11-11T22:00:38+00:00",
     "last_seen": "2026-12-31T08:47:36+00:00",
     "last_verified": "2026-12-31T08:47:36+00:00",
-    "last_changed": "2026-12-22T08:22:21+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1828,
     "discovered_via": "seed",
@@ -4956,6 +5226,17 @@
         "source_url": "https://www.vidyadhan.org/apply",
         "old_evidence": null,
         "new_evidence": null
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "verification_status",
+        "old_value": "VERIFIED",
+        "new_value": "REVIEW_REQUIRED",
+        "source_url": "https://www.vidyadhan.org/apply",
+        "old_evidence": null,
+        "new_evidence": "Page still mentions the scholarship but its details could not be re-extracted"
       }
     ]
   },
@@ -4997,7 +5278,7 @@
     "academic_year": "2026-27",
     "status_statement": "Applications for the 2026-27 scholarships are now closed.",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 49 consecutive runs ()",
+    "status_reason": "Official source unreachable for 50 consecutive runs ()",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 97.0,
     "score_breakdown": [
@@ -5047,8 +5328,8 @@
     "first_seen": "2026-11-11T22:00:41+00:00",
     "last_seen": "2026-11-11T22:16:52+00:00",
     "last_verified": "2026-11-11T22:16:52+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 49,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 50,
     "current_snapshot_id": 411,
     "discovered_via": "link",
     "evidence": [
@@ -5729,6 +6010,17 @@
         "source_url": "https://scholarships.reliancefoundation.org/PG_Scholarship",
         "old_evidence": null,
         "new_evidence": ""
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://scholarships.reliancefoundation.org/PG_Scholarship",
+        "new_value": null,
+        "source_url": "https://scholarships.reliancefoundation.org/PG_Scholarship",
+        "old_evidence": null,
+        "new_evidence": ""
       }
     ]
   },
@@ -5771,7 +6063,7 @@
     "academic_year": "2026-27",
     "status_statement": "Applications for the 2026-27 scholarships are now closed.",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 49 consecutive runs ()",
+    "status_reason": "Official source unreachable for 50 consecutive runs ()",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 97.0,
     "score_breakdown": [
@@ -5821,8 +6113,8 @@
     "first_seen": "2026-11-11T22:00:41+00:00",
     "last_seen": "2026-11-11T22:16:52+00:00",
     "last_verified": "2026-11-11T22:16:52+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 49,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 50,
     "current_snapshot_id": 408,
     "discovered_via": "link",
     "evidence": [
@@ -6511,6 +6803,17 @@
         "source_url": "https://scholarships.reliancefoundation.org/UG_Scholarship",
         "old_evidence": null,
         "new_evidence": ""
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://scholarships.reliancefoundation.org/UG_Scholarship",
+        "new_value": null,
+        "source_url": "https://scholarships.reliancefoundation.org/UG_Scholarship",
+        "old_evidence": null,
+        "new_evidence": ""
       }
     ]
   },
@@ -6549,9 +6852,9 @@
     "selection_process": "Not specified",
     "renewal_requirements": "Not specified",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 94.0,
     "score_breakdown": [
@@ -6599,11 +6902,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -6611,7 +6914,7 @@
         "value": "Icar National Talent Scholarship(Nts-Ug) (Merit Based Scheme)",
         "evidence_text": "## Icar National Talent Scholarship(Nts-Ug) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -6619,15 +6922,15 @@
         "value": "Undergraduate",
         "evidence_text": "## Icar National Talent Scholarship(Nts-Ug) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:level-keywords"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -6635,15 +6938,23 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -6733,6 +7044,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -6771,9 +7104,9 @@
     "selection_process": "Each stateruT will conduct its own test at stage of class vIII for selection of students for the award of the National Means-cum-Merit scholanhip. The state Level",
     "renewal_requirements": "renew their application on NSp within stipurated time period. The sanction of firnds",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 94.0,
     "score_breakdown": [
@@ -6821,11 +7154,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-11T17:27:24+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -6833,15 +7166,15 @@
         "value": "National Means Cum Merit Scholarship (Merit Based Scheme)",
         "evidence_text": "## National Means Cum Merit Scholarship (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -6849,15 +7182,23 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -7002,6 +7343,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": null,
         "new_evidence": null
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -7036,9 +7399,9 @@
     "selection_process": "Not specified",
     "renewal_requirements": "i. Latest Service Certificate issued by respective offices of the serving personnel for category IV. (As per Annexure II). ii. Applicants are required to upload scanned copy of the previous class mark-sheet/Grade card/Proof of up gradation to next class issued by competent authority. (as the case may be). Detailed guidelines and documents/prescribed proforma shall be available on the website:",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 94.0,
     "score_breakdown": [
@@ -7086,11 +7449,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -7098,15 +7461,15 @@
         "value": "Prime Minister'S Scholarship Scheme For Ministry Of Railways (Merit Based Scheme)",
         "evidence_text": "## Prime Minister'S Scholarship Scheme For Ministry Of Railways (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -7114,15 +7477,23 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -7250,6 +7621,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -7290,9 +7683,9 @@
     "selection_process": "Not specified",
     "renewal_requirements": "Not specified",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 94.0,
     "score_breakdown": [
@@ -7340,11 +7733,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-30T08:48:02+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -7352,7 +7745,7 @@
         "value": "Stipend Scheme For Under Graduate And Post Graduate Studies In Indian Statistical Institute-Kolkata (Merit Based Scheme)",
         "evidence_text": "## Stipend Scheme For Under Graduate And Post Graduate Studies In Indian Statistical Institute-Kolkata (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -7360,15 +7753,15 @@
         "value": "Undergraduate, Postgraduate",
         "evidence_text": "## Stipend Scheme For Under Graduate And Post Graduate Studies In Indian Statistical Institute-Kolkata (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:level-keywords"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -7376,15 +7769,23 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -7496,6 +7897,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": null,
         "new_evidence": "A monthly Stipend is awarded at the time of admission to each student, which is valid\ninitially for the first semester only. Stipends are given after the end of each month for\ntwelve months in each academic year. The first stipend is given after two months of"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -7584,8 +8007,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:37+00:00",
-    "last_verified": "2026-12-31T08:47:37+00:00",
+    "last_seen": "2027-01-01T09:17:08+00:00",
+    "last_verified": "2027-01-01T09:17:08+00:00",
     "last_changed": "2026-11-18T09:28:49+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1380,
@@ -7786,7 +8209,7 @@
     "academic_year": "2024-25",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 49 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 50 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 93.0,
     "score_breakdown": [
@@ -7836,8 +8259,8 @@
     "first_seen": "2026-11-11T22:00:41+00:00",
     "last_seen": "2026-11-11T22:16:52+00:00",
     "last_verified": "2026-11-11T22:16:52+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 49,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 50,
     "current_snapshot_id": 553,
     "discovered_via": "link",
     "evidence": [
@@ -8515,6 +8938,17 @@
         "source_url": "https://pdf.aicte.gov.in/",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://pdf.aicte.gov.in/",
+        "new_value": null,
+        "source_url": "https://pdf.aicte.gov.in/",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -8553,9 +8987,9 @@
     "selection_process": "Not specified",
     "renewal_requirements": "Not specified",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -8603,11 +9037,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -8615,7 +9049,7 @@
         "value": "Icar Junior Research Fellowships(Jrf) And Senior Research Fellowships(Srf) (Merit Based Scheme)",
         "evidence_text": "## Icar Junior Research Fellowships(Jrf) And Senior Research Fellowships(Srf) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -8623,15 +9057,15 @@
         "value": "Doctoral/Research",
         "evidence_text": "## Icar Junior Research Fellowships(Jrf) And Senior Research Fellowships(Srf) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:level-keywords"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -8639,15 +9073,23 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -8681,6 +9123,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -8719,9 +9183,9 @@
     "selection_process": "Not specified",
     "renewal_requirements": "Not specified",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -8769,11 +9233,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -8781,7 +9245,7 @@
         "value": "Icar Post Graduate Scholarship(Pgs) (Merit Based Scheme)",
         "evidence_text": "## Icar Post Graduate Scholarship(Pgs) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -8789,15 +9253,15 @@
         "value": "Postgraduate",
         "evidence_text": "## Icar Post Graduate Scholarship(Pgs) (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:level-keywords"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -8805,15 +9269,23 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -8847,6 +9319,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -8886,9 +9380,9 @@
     "selection_process": "Not specified",
     "renewal_requirements": "Not specified",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -8936,11 +9430,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -8948,7 +9442,7 @@
         "value": "Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
         "evidence_text": "## Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -8956,7 +9450,7 @@
         "value": "Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
         "evidence_text": "## Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:disability"
       },
       {
@@ -8964,15 +9458,15 @@
         "value": "Post-matric",
         "evidence_text": "## Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:level-keywords"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -8980,15 +9474,23 @@
         "value": "2026-07-25",
         "evidence_text": "Scheme Open from : 25-07-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -9094,6 +9596,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -9183,11 +9707,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
     "last_changed": "2026-11-11T22:00:43+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -9195,7 +9719,7 @@
         "value": "Pre Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
         "evidence_text": "## Pre Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -9203,7 +9727,7 @@
         "value": "Pre Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
         "evidence_text": "## Pre Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:disability"
       },
       {
@@ -9211,7 +9735,7 @@
         "value": "Pre-matric (Class 1-10)",
         "evidence_text": "## Pre Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:level-keywords"
       },
       {
@@ -9219,7 +9743,7 @@
         "value": "2026-10-31",
         "evidence_text": "Student Application Closed on : 31-10-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -9227,7 +9751,7 @@
         "value": "2026-07-25",
         "evidence_text": "Scheme Open from : 25-07-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -9235,7 +9759,7 @@
         "value": "Student Application Closed on : 31-10-2026",
         "evidence_text": "Student Application Closed on : 31-10-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:status-statement"
       },
       {
@@ -9243,7 +9767,7 @@
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -9378,7 +9902,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 8 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 9 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -9428,8 +9952,8 @@
     "first_seen": "2026-11-11T22:00:43+00:00",
     "last_seen": "2026-12-18T07:34:46+00:00",
     "last_verified": "2026-12-18T07:34:46+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 8,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 9,
     "current_snapshot_id": 497,
     "discovered_via": "link",
     "evidence": [
@@ -9901,6 +10425,17 @@
         "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=1&detail=57135744",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=1&detail=57135744",
+        "new_value": null,
+        "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=1&detail=57135744",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -9941,7 +10476,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 8 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 9 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -9991,8 +10526,8 @@
     "first_seen": "2026-11-11T22:00:43+00:00",
     "last_seen": "2026-12-18T07:34:46+00:00",
     "last_verified": "2026-12-18T07:34:46+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 8,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 9,
     "current_snapshot_id": 498,
     "discovered_via": "link",
     "evidence": [
@@ -10464,6 +10999,17 @@
         "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?origin=4&status=3&subjectGrps=&daad=&q=&page=3&detail=57135743",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?origin=4&status=3&subjectGrps=&daad=&q=&page=3&detail=57135743",
+        "new_value": null,
+        "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?origin=4&status=3&subjectGrps=&daad=&q=&page=3&detail=57135743",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -10504,7 +11050,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 8 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 9 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -10554,8 +11100,8 @@
     "first_seen": "2026-11-11T22:00:43+00:00",
     "last_seen": "2026-12-18T07:34:46+00:00",
     "last_verified": "2026-12-18T07:34:46+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 8,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 9,
     "current_snapshot_id": 1062,
     "discovered_via": "link",
     "evidence": [
@@ -11043,6 +11589,17 @@
         "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=2&detail=50109971",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=2&detail=50109971",
+        "new_value": null,
+        "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=2&detail=50109971",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -11083,7 +11640,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 8 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 9 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 88.0,
     "score_breakdown": [
@@ -11133,8 +11690,8 @@
     "first_seen": "2026-11-11T22:00:43+00:00",
     "last_seen": "2026-12-18T07:34:46+00:00",
     "last_verified": "2026-12-18T07:34:46+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 8,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 9,
     "current_snapshot_id": 502,
     "discovered_via": "link",
     "evidence": [
@@ -11614,6 +12171,17 @@
         "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=1&detail=57135742",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=1&detail=57135742",
+        "new_value": null,
+        "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=4&subjectGrps=&daad=1&intention=&q=&page=1&detail=57135742",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -11656,7 +12224,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 49 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 50 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 86.0,
     "score_breakdown": [
@@ -11706,8 +12274,8 @@
     "first_seen": "2026-11-11T22:00:43+00:00",
     "last_seen": "2026-11-11T22:16:53+00:00",
     "last_verified": "2026-11-11T22:16:53+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 49,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 50,
     "current_snapshot_id": 517,
     "discovered_via": "link",
     "evidence": [
@@ -12361,6 +12929,17 @@
         "source_url": "https://yukti.mic.gov.in/aicte-fellowship",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://yukti.mic.gov.in/aicte-fellowship",
+        "new_value": null,
+        "source_url": "https://yukti.mic.gov.in/aicte-fellowship",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -12450,8 +13029,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 376,
@@ -12708,8 +13287,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 383,
@@ -12969,8 +13548,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 380,
@@ -13225,8 +13804,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 394,
@@ -13571,8 +14150,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 384,
@@ -13812,8 +14391,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 374,
@@ -14081,8 +14660,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 388,
@@ -14443,8 +15022,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 389,
@@ -14797,8 +15376,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 386,
@@ -15160,8 +15739,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 390,
@@ -15540,8 +16119,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 387,
@@ -15801,8 +16380,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 378,
@@ -16058,8 +16637,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 396,
@@ -16329,7 +16908,7 @@
     "academic_year": "2025-26",
     "status_statement": "Portal is open for Students.",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 49 consecutive runs (ConnectTimeout: HTTPSConnectionPool(host='scholarships.punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='scholar)",
+    "status_reason": "Official source unreachable for 50 consecutive runs (ConnectTimeout: HTTPSConnectionPool(host='scholarships.punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='scholar)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 85.0,
     "score_breakdown": [
@@ -16379,8 +16958,8 @@
     "first_seen": "2026-11-11T22:00:37+00:00",
     "last_seen": "2026-11-11T22:16:47+00:00",
     "last_verified": "2026-11-11T22:16:47+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 49,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 50,
     "current_snapshot_id": 137,
     "discovered_via": "seed",
     "evidence": [
@@ -17026,6 +17605,17 @@
         "source_url": "https://scholarships.punjab.gov.in/",
         "old_evidence": null,
         "new_evidence": "ConnectTimeout: HTTPSConnectionPool(host='scholarships.punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='scholar"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://scholarships.punjab.gov.in/",
+        "new_value": null,
+        "source_url": "https://scholarships.punjab.gov.in/",
+        "old_evidence": null,
+        "new_evidence": "ConnectTimeout: HTTPSConnectionPool(host='scholarships.punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='scholar"
       }
     ]
   },
@@ -17074,7 +17664,7 @@
     "academic_year": "2020-21",
     "status_statement": "Applications for the Fellowships/Scholarships/Awards are invited from registered and eligible students every year through Chairpersons of Centres/Deans of Schools and are awarded on the recommendations of the Committees constituted for the purpose. Details can be avail from Room No.020 (Ground Floor",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 49 consecutive runs ()",
+    "status_reason": "Official source unreachable for 50 consecutive runs ()",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 85.0,
     "score_breakdown": [
@@ -17124,8 +17714,8 @@
     "first_seen": "2026-11-11T22:00:40+00:00",
     "last_seen": "2026-11-11T22:16:50+00:00",
     "last_verified": "2026-11-11T22:16:50+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 49,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 50,
     "current_snapshot_id": 398,
     "discovered_via": "link",
     "evidence": [
@@ -17843,6 +18433,17 @@
         "source_url": "https://www.jnu.ac.in/content/fellowshipsscholarships",
         "old_evidence": null,
         "new_evidence": ""
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www.jnu.ac.in/content/fellowshipsscholarships",
+        "new_value": null,
+        "source_url": "https://www.jnu.ac.in/content/fellowshipsscholarships",
+        "old_evidence": null,
+        "new_evidence": ""
       }
     ]
   },
@@ -17933,8 +18534,8 @@
       }
     ],
     "first_seen": "2026-12-24T08:14:23+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
     "last_changed": "2026-12-24T08:14:23+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1719,
@@ -18208,7 +18809,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 8 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 9 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 84.0,
     "score_breakdown": [
@@ -18258,8 +18859,8 @@
     "first_seen": "2026-11-11T22:00:43+00:00",
     "last_seen": "2026-12-18T07:34:46+00:00",
     "last_verified": "2026-12-18T07:34:46+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 8,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 9,
     "current_snapshot_id": 884,
     "discovered_via": "link",
     "evidence": [
@@ -18723,6 +19324,17 @@
         "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=&origin=&subjectGrps=&daad=&intention=&q=&page=1&detail=50026200",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=&origin=&subjectGrps=&daad=&intention=&q=&page=1&detail=50026200",
+        "new_value": null,
+        "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=&origin=&subjectGrps=&daad=&intention=&q=&page=1&detail=50026200",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -18761,9 +19373,9 @@
     "selection_process": "Not specified",
     "renewal_requirements": "Not specified",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 82.0,
     "score_breakdown": [
@@ -18811,11 +19423,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -18823,7 +19435,7 @@
         "value": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Post Matric (Welfare Based Scheme)",
         "evidence_text": "## Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Post Matric (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -18831,15 +19443,15 @@
         "value": "Post-matric",
         "evidence_text": "## Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Post Matric (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:level-keywords"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -18847,15 +19459,23 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       }
     ],
@@ -18900,6 +19520,28 @@
         "field": "lifecycle_status",
         "old_value": "EXPIRED",
         "new_value": "EXPIRING_SOON",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": null,
         "new_evidence": null
@@ -18991,11 +19633,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
     "last_changed": "2026-11-11T22:00:43+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -19003,7 +19645,7 @@
         "value": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Pre Matric (Welfare Based Scheme)",
         "evidence_text": "## Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Pre Matric (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -19011,7 +19653,7 @@
         "value": "Pre-matric (Class 1-10)",
         "evidence_text": "## Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Pre Matric (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:level-keywords"
       },
       {
@@ -19019,7 +19661,7 @@
         "value": "2026-10-31",
         "evidence_text": "Student Application Closed on : 31-10-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -19027,7 +19669,7 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -19035,7 +19677,7 @@
         "value": "Student Application Closed on : 31-10-2026",
         "evidence_text": "Student Application Closed on : 31-10-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:status-statement"
       },
       {
@@ -19043,7 +19685,7 @@
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       }
     ],
@@ -19147,11 +19789,11 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-31T08:47:30+00:00",
-    "last_verified": "2026-12-31T08:47:30+00:00",
+    "last_seen": "2027-01-01T09:17:01+00:00",
+    "last_verified": "2027-01-01T09:17:01+00:00",
     "last_changed": "2026-11-11T22:00:34+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1825,
+    "current_snapshot_id": 1849,
     "discovered_via": "seed",
     "evidence": [
       {
@@ -19159,7 +19801,7 @@
         "value": "Savitribai Jyotirao Phule Fellowship For Single Girl Child",
         "evidence_text": "## Savitribai Jyotirao Phule Fellowship For Single Girl Child",
         "source_url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship3",
-        "snapshot_id": 1825,
+        "snapshot_id": 1849,
         "method": "rule:heading"
       },
       {
@@ -19167,7 +19809,7 @@
         "value": "University Grants Commission",
         "evidence_text": "University Grants Commission (UGC)",
         "source_url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship3",
-        "snapshot_id": 1825,
+        "snapshot_id": 1849,
         "method": "rule:provider-org-mention"
       },
       {
@@ -19175,7 +19817,7 @@
         "value": "@Rs. 37,000/-pm for 2 years / @Rs. 42,000/- pm for remaining period / Rs. 10,000/- pa for initial two years / Rs. 20,500/- pa for remaining tenure.",
         "evidence_text": "@Rs. 37,000/-pm for 2 years",
         "source_url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship3",
-        "snapshot_id": 1825,
+        "snapshot_id": 1849,
         "method": "rule:benefit"
       },
       {
@@ -19183,7 +19825,7 @@
         "value": "@Rs. 37,000/-pm for 2 years / @Rs. 42,000/- pm for remaining period / Rs. 10,000/- pa for initial two years / Rs. 20,500/- pa for remaining tenure.",
         "evidence_text": "@Rs. 42,000/- pm for remaining period",
         "source_url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship3",
-        "snapshot_id": 1825,
+        "snapshot_id": 1849,
         "method": "rule:benefit"
       },
       {
@@ -19191,7 +19833,7 @@
         "value": "@Rs. 37,000/-pm for 2 years / @Rs. 42,000/- pm for remaining period / Rs. 10,000/- pa for initial two years / Rs. 20,500/- pa for remaining tenure.",
         "evidence_text": "Rs. 10,000/- pa for initial two years",
         "source_url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship3",
-        "snapshot_id": 1825,
+        "snapshot_id": 1849,
         "method": "rule:benefit"
       },
       {
@@ -19199,7 +19841,7 @@
         "value": "@Rs. 37,000/-pm for 2 years / @Rs. 42,000/- pm for remaining period / Rs. 10,000/- pa for initial two years / Rs. 20,500/- pa for remaining tenure.",
         "evidence_text": "Rs. 20,500/- pa for remaining tenure.",
         "source_url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship3",
-        "snapshot_id": 1825,
+        "snapshot_id": 1849,
         "method": "rule:benefit"
       },
       {
@@ -19207,7 +19849,7 @@
         "value": "Any single girl child of her parents pursuing Ph.D. in any stream/subject in recognised Universities/Colleges/ Institutes is eligible to apply under the scheme.",
         "evidence_text": "Any single girl child of her parents pursuing Ph.D. in any stream/subject in recognised Universities/Colleges/ Institutes is eligible to apply under the scheme.",
         "source_url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship3",
-        "snapshot_id": 1825,
+        "snapshot_id": 1849,
         "method": "rule:section"
       },
       {
@@ -19215,7 +19857,7 @@
         "value": "Any single girl child of her parents pursuing Ph.D. in any stream/subject in recognised Universities/Colleges/ Institutes is eligible to apply under the scheme.",
         "evidence_text": "Any single girl child of her parents pursuing Ph.D. in any stream/subject in recognised Universities/Colleges/ Institutes is eligible to apply under the scheme.",
         "source_url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship3",
-        "snapshot_id": 1825,
+        "snapshot_id": 1849,
         "method": "rule:course"
       },
       {
@@ -19223,7 +19865,7 @@
         "value": "Doctoral/Research",
         "evidence_text": "Any single girl child of her parents pursuing Ph.D. in any stream/subject in recognised Universities/Colleges/ Institutes is eligible to apply under the scheme.",
         "source_url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship3",
-        "snapshot_id": 1825,
+        "snapshot_id": 1849,
         "method": "rule:level-keywords"
       },
       {
@@ -19231,7 +19873,7 @@
         "value": "Female students only",
         "evidence_text": "## Savitribai Jyotirao Phule Fellowship For Single Girl Child",
         "source_url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship3",
-        "snapshot_id": 1825,
+        "snapshot_id": 1849,
         "method": "rule:gender(name)"
       },
       {
@@ -19239,7 +19881,7 @@
         "value": "Online",
         "evidence_text": "The number of slots for fellowship will be decided every year on the basis of eligible applications complete in all respects, received through online mode.",
         "source_url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship3",
-        "snapshot_id": 1825,
+        "snapshot_id": 1849,
         "method": "rule:application-mode"
       }
     ],
@@ -19312,9 +19954,9 @@
     "selection_process": "Not specified",
     "renewal_requirements": "Not specified",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 82.0,
     "score_breakdown": [
@@ -19362,11 +20004,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -19374,7 +20016,7 @@
         "value": "Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)",
         "evidence_text": "## Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
@@ -19382,15 +20024,15 @@
         "value": "Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)",
         "evidence_text": "## Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:disability"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -19398,15 +20040,23 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       },
       {
@@ -19512,6 +20162,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -19602,8 +20274,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 377,
@@ -19844,8 +20516,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 385,
@@ -20106,8 +20778,8 @@
       }
     ],
     "first_seen": "2026-11-12T09:19:26+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 606,
@@ -20390,8 +21062,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 395,
@@ -20671,8 +21343,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 379,
@@ -20896,8 +21568,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 381,
@@ -21138,8 +21810,8 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-31T08:47:31+00:00",
-    "last_verified": "2026-12-31T08:47:31+00:00",
+    "last_seen": "2027-01-01T09:17:03+00:00",
+    "last_verified": "2027-01-01T09:17:03+00:00",
     "last_changed": "2026-12-17T08:14:08+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 122,
@@ -21325,8 +21997,8 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-31T08:47:33+00:00",
-    "last_verified": "2026-12-31T08:47:33+00:00",
+    "last_seen": "2027-01-01T09:17:04+00:00",
+    "last_verified": "2027-01-01T09:17:04+00:00",
     "last_changed": "2026-11-11T22:00:36+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1552,
@@ -21525,12 +22197,12 @@
     "closing_date": null,
     "application_mode": "Online",
     "documents_required": "Not specified",
-    "selection_process": "25th December to 30th December 2026: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates. / 25th August to 10th September 2026: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates.",
+    "selection_process": "5th January to 15th January 2027: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates. / 25th August to 10th September 2026: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates.",
     "renewal_requirements": "Not specified",
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "REVIEW_REQUIRED",
-    "status_reason": "Page still mentions the scholarship but its details could not be re-extracted",
+    "status_reason": "No closing date or open/closed statement on the official source",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 77.0,
     "score_breakdown": [
@@ -21578,11 +22250,11 @@
       }
     ],
     "first_seen": "2026-12-21T08:13:03+00:00",
-    "last_seen": "2026-12-21T08:13:03+00:00",
-    "last_verified": "2026-12-21T08:13:03+00:00",
+    "last_seen": "2027-01-01T09:17:07+00:00",
+    "last_verified": "2027-01-01T09:17:07+00:00",
     "last_changed": "2026-12-21T08:13:03+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1644,
+    "current_snapshot_id": 1852,
     "discovered_via": "reverify",
     "evidence": [
       {
@@ -21590,7 +22262,7 @@
         "value": "Vidyadhan Mathura Scholarship for Women in STEM – UP - Program Closed",
         "evidence_text": "## Vidyadhan Mathura Scholarship for Women in STEM – UP - Program Closed Click here for details",
         "source_url": "https://www.vidyadhan.org/apply",
-        "snapshot_id": 1644,
+        "snapshot_id": 1852,
         "method": "rule:heading"
       },
       {
@@ -21598,7 +22270,7 @@
         "value": "Sarojini Damodaran Foundation",
         "evidence_text": "Vidyadhan Scholarship Program from Sarojini Damodaran Foundation supports the college education of meritorious students from economically challenged families. The students are selected after completion of 10th grade /SSLC through a rigorous selection process including test and interview. Currently Vidyadhan program has around 14,000+ students across the following states: Kerala, Karnataka, Tamil Nadu, Puducherry, Andhra Pradesh, Telangana, Gujarat, Maharashtra, Goa, Odisha, New Delhi, Ladhak, Bihar, Jharkhand, Punjab, Himachal Pradesh, Uttar Pradesh, Haryana, Chandigarh, West Bengal, Meghalaya and Rajasthan.",
         "source_url": "https://www.vidyadhan.org/apply",
-        "snapshot_id": 1644,
+        "snapshot_id": 1852,
         "method": "rule:provider-org-mention"
       },
       {
@@ -21606,7 +22278,7 @@
         "value": "Class 11-12",
         "evidence_text": "## West Bengal Higher Secondary Programs for 2026 - Program Closed Click here for details",
         "source_url": "https://www.vidyadhan.org/apply",
-        "snapshot_id": 1644,
+        "snapshot_id": 1852,
         "method": "rule:level-keywords"
       },
       {
@@ -21614,23 +22286,23 @@
         "value": "Female students only",
         "evidence_text": "## Vidyadhan Mathura Scholarship for Women in STEM – UP - Program Closed Click here for details",
         "source_url": "https://www.vidyadhan.org/apply",
-        "snapshot_id": 1644,
+        "snapshot_id": 1852,
         "method": "rule:gender(name)"
       },
       {
         "field": "selection_process",
-        "value": "25th December to 30th December 2026: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates. / 25th August to 10th September 2026: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates.",
-        "evidence_text": "- 25th December to 30th December 2026: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates.",
+        "value": "5th January to 15th January 2027: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates. / 25th August to 10th September 2026: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates.",
+        "evidence_text": "- 5th January to 15th January 2027: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates.",
         "source_url": "https://www.vidyadhan.org/apply",
-        "snapshot_id": 1644,
+        "snapshot_id": 1852,
         "method": "rule:selection"
       },
       {
         "field": "selection_process",
-        "value": "25th December to 30th December 2026: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates. / 25th August to 10th September 2026: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates.",
+        "value": "5th January to 15th January 2027: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates. / 25th August to 10th September 2026: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates.",
         "evidence_text": "- 25th August to 10th September 2026: Interviews will be scheduled during this time frame. Exact date will be intimated to each of the shortlisted candidates.",
         "source_url": "https://www.vidyadhan.org/apply",
-        "snapshot_id": 1644,
+        "snapshot_id": 1852,
         "method": "rule:selection"
       },
       {
@@ -21638,7 +22310,7 @@
         "value": "Online",
         "evidence_text": "- You need to have a personal Email Account to apply online. DO NOT USE THE EMAIL ID of cyber café/DTP centre since all future communications will be sent to the registered email id. If you do not have an email ID, please create a new account in www.gmail.com or with any other email service providers. Please memorize the email login and password for future use.",
         "source_url": "https://www.vidyadhan.org/apply",
-        "snapshot_id": 1644,
+        "snapshot_id": 1852,
         "method": "rule:application-mode"
       },
       {
@@ -21646,7 +22318,7 @@
         "value": "https://www.vidyadhan.org/register/student",
         "evidence_text": "link text \"Apply Now\" -> https://www.vidyadhan.org/register/student",
         "source_url": "https://www.vidyadhan.org/apply",
-        "snapshot_id": 1644,
+        "snapshot_id": 1852,
         "method": "rule:link-anchor"
       }
     ],
@@ -21701,7 +22373,7 @@
     "academic_year": "Not specified",
     "status_statement": "The application portal is open.",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 8 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 9 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 76.0,
     "score_breakdown": [
@@ -21751,8 +22423,8 @@
     "first_seen": "2026-11-11T22:00:40+00:00",
     "last_seen": "2026-12-18T07:34:43+00:00",
     "last_verified": "2026-12-18T07:34:43+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 8,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 9,
     "current_snapshot_id": 271,
     "discovered_via": "sitemap",
     "evidence": [
@@ -22176,6 +22848,17 @@
         "source_url": "https://www.daad.in/en/study-research-in-germany/studying-in-germany/phd-studies/bi-nationally-supervised-doctoral-degree-scholarship/",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www.daad.in/en/study-research-in-germany/studying-in-germany/phd-studies/bi-nationally-supervised-doctoral-degree-scholarship/",
+        "new_value": null,
+        "source_url": "https://www.daad.in/en/study-research-in-germany/studying-in-germany/phd-studies/bi-nationally-supervised-doctoral-degree-scholarship/",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -22265,8 +22948,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:37+00:00",
-    "last_verified": "2026-12-31T08:47:37+00:00",
+    "last_seen": "2027-01-01T09:17:08+00:00",
+    "last_verified": "2027-01-01T09:17:08+00:00",
     "last_changed": "2026-12-24T08:14:20+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1707,
@@ -22437,11 +23120,11 @@
     "application_mode": "Not specified",
     "documents_required": "Not specified",
     "selection_process": "Not specified",
-    "renewal_requirements": "Scheme Open from : 01-06-2026 Student Application Open till : 31-12-2026 Defective Application Verification Open till:15-01-2027 Institute Verification Open till:15-01-2027 DNO/SNO/MNO Verification Open till:31-01-2027",
+    "renewal_requirements": "Scheme Open from : 01-06-2026 Student Application Closed on : 31-12-2026 Defective Application Verification Open till:15-01-2027 Institute Verification Open till:15-01-2027 DNO/SNO/MNO Verification Open till:31-01-2027",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 76.0,
     "score_breakdown": [
@@ -22489,11 +23172,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -22501,15 +23184,15 @@
         "value": "National Renewable Energy Fellowship Scheme (Merit Based Scheme)",
         "evidence_text": "## National Renewable Energy Fellowship Scheme (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -22517,47 +23200,55 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
+      },
+      {
         "field": "renewal_requirements",
-        "value": "Scheme Open from : 01-06-2026 Student Application Open till : 31-12-2026 Defective Application Verification Open till:15-01-2027 Institute Verification Open till:15-01-2027 DNO/SNO/MNO Verification Open till:31-01-2027",
+        "value": "Scheme Open from : 01-06-2026 Student Application Closed on : 31-12-2026 Defective Application Verification Open till:15-01-2027 Institute Verification Open till:15-01-2027 DNO/SNO/MNO Verification Open till:31-01-2027",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:section"
       },
       {
         "field": "renewal_requirements",
-        "value": "Scheme Open from : 01-06-2026 Student Application Open till : 31-12-2026 Defective Application Verification Open till:15-01-2027 Institute Verification Open till:15-01-2027 DNO/SNO/MNO Verification Open till:31-01-2027",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "value": "Scheme Open from : 01-06-2026 Student Application Closed on : 31-12-2026 Defective Application Verification Open till:15-01-2027 Institute Verification Open till:15-01-2027 DNO/SNO/MNO Verification Open till:31-01-2027",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:section"
       },
       {
         "field": "renewal_requirements",
-        "value": "Scheme Open from : 01-06-2026 Student Application Open till : 31-12-2026 Defective Application Verification Open till:15-01-2027 Institute Verification Open till:15-01-2027 DNO/SNO/MNO Verification Open till:31-01-2027",
+        "value": "Scheme Open from : 01-06-2026 Student Application Closed on : 31-12-2026 Defective Application Verification Open till:15-01-2027 Institute Verification Open till:15-01-2027 DNO/SNO/MNO Verification Open till:31-01-2027",
         "evidence_text": "Defective Application Verification Open till:15-01-2027",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:section"
       },
       {
         "field": "renewal_requirements",
-        "value": "Scheme Open from : 01-06-2026 Student Application Open till : 31-12-2026 Defective Application Verification Open till:15-01-2027 Institute Verification Open till:15-01-2027 DNO/SNO/MNO Verification Open till:31-01-2027",
+        "value": "Scheme Open from : 01-06-2026 Student Application Closed on : 31-12-2026 Defective Application Verification Open till:15-01-2027 Institute Verification Open till:15-01-2027 DNO/SNO/MNO Verification Open till:31-01-2027",
         "evidence_text": "Institute Verification Open till:15-01-2027",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:section"
       },
       {
         "field": "renewal_requirements",
-        "value": "Scheme Open from : 01-06-2026 Student Application Open till : 31-12-2026 Defective Application Verification Open till:15-01-2027 Institute Verification Open till:15-01-2027 DNO/SNO/MNO Verification Open till:31-01-2027",
+        "value": "Scheme Open from : 01-06-2026 Student Application Closed on : 31-12-2026 Defective Application Verification Open till:15-01-2027 Institute Verification Open till:15-01-2027 DNO/SNO/MNO Verification Open till:31-01-2027",
         "evidence_text": "DNO/SNO/MNO Verification Open till:31-01-2027",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:section"
       },
       {
@@ -22565,7 +23256,7 @@
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       }
     ],
@@ -22591,6 +23282,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -22682,8 +23395,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 373,
@@ -22971,8 +23684,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 371,
@@ -23222,9 +23935,9 @@
     "selection_process": "Not specified",
     "renewal_requirements": "Not specified",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 76.0,
     "score_breakdown": [
@@ -23272,11 +23985,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -23284,15 +23997,15 @@
         "value": "Prime Minister'S Scholarship Scheme For Central Armed Police Forces And Assam Rifles (Merit Based Scheme)",
         "evidence_text": "## Prime Minister'S Scholarship Scheme For Central Armed Police Forces And Assam Rifles (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -23300,15 +24013,23 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       }
     ],
@@ -23334,6 +24055,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -23368,9 +24111,9 @@
     "selection_process": "Not specified",
     "renewal_requirements": "Not specified",
     "academic_year": "Not specified",
-    "status_statement": "Not specified",
-    "lifecycle_status": "EXPIRING_SOON",
-    "status_reason": "Closes on 2026-12-31 (0 days left)",
+    "status_statement": "Student Application Closed on : 31-12-2026",
+    "lifecycle_status": "EXPIRED",
+    "status_reason": "Closing date 2026-12-31 has passed",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 76.0,
     "score_breakdown": [
@@ -23418,11 +24161,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
-    "last_changed": "2026-12-01T18:22:21+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
+    "last_changed": "2027-01-01T09:17:11+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1527,
+    "current_snapshot_id": 1854,
     "discovered_via": "link",
     "evidence": [
       {
@@ -23430,15 +24173,15 @@
         "value": "Prime Minister'S Scholarship Scheme For Wards Of States/UTs Police Personnel Martyred During Terror/Naxal Attacks (Merit Based Scheme)",
         "evidence_text": "## Prime Minister'S Scholarship Scheme For Wards Of States/UTs Police Personnel Martyred During Terror/Naxal Attacks (Merit Based Scheme)",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:heading"
       },
       {
         "field": "closing_date",
         "value": "2026-12-31",
-        "evidence_text": "Student Application Open till : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
       },
       {
@@ -23446,15 +24189,23 @@
         "value": "2026-06-01",
         "evidence_text": "Scheme Open from : 01-06-2026",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:date-label"
+      },
+      {
+        "field": "status_statement",
+        "value": "Student Application Closed on : 31-12-2026",
+        "evidence_text": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "snapshot_id": 1854,
+        "method": "rule:status-statement"
       },
       {
         "field": "application_url",
         "value": "https://scholarships.gov.in/otrapplication/",
         "evidence_text": "link text \"Apply For One Time Registration (OTR)\" -> https://scholarships.gov.in/otrapplication/",
         "source_url": "https://scholarships.gov.in/All-Scholarships",
-        "snapshot_id": 1527,
+        "snapshot_id": 1854,
         "method": "rule:link-anchor"
       }
     ],
@@ -23480,6 +24231,28 @@
         "source_url": "https://scholarships.gov.in/All-Scholarships",
         "old_evidence": "Student Application Open till : 30-11-2026",
         "new_evidence": "Student Application Open till : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "FIELD_ADDED",
+        "field": "status_statement",
+        "old_value": "Not specified",
+        "new_value": "Student Application Closed on : 31-12-2026",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": "Student Application Closed on : 31-12-2026"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "STATUS_CHANGED",
+        "field": "lifecycle_status",
+        "old_value": "EXPIRING_SOON",
+        "new_value": "EXPIRED",
+        "source_url": "https://scholarships.gov.in/All-Scholarships",
+        "old_evidence": null,
+        "new_evidence": null
       }
     ]
   },
@@ -23520,7 +24293,7 @@
     "academic_year": "2023-24",
     "status_statement": "Advertisement: Applications are invited for Post Graduate (GATE/ GPAT) Scholarship",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 51 consecutive runs (ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes/PG-Scholarship-Scheme (Caused by New)",
+    "status_reason": "Official source unreachable for 52 consecutive runs (ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes/PG-Scholarship-Scheme (Caused by New)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 75.0,
     "score_breakdown": [
@@ -23570,8 +24343,8 @@
     "first_seen": "2026-11-11T21:21:17+00:00",
     "last_seen": "2026-11-11T21:21:17+00:00",
     "last_verified": "2025-10-01",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 51,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 52,
     "current_snapshot_id": 71,
     "discovered_via": "link",
     "evidence": [
@@ -24231,6 +25004,17 @@
         "source_url": "https://aicte-india.org/schemes/students-development-schemes/PG-Scholarship-Scheme",
         "old_evidence": null,
         "new_evidence": "ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes/PG-Scholarship-Scheme (Caused by New"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://aicte-india.org/schemes/students-development-schemes/PG-Scholarship-Scheme",
+        "new_value": null,
+        "source_url": "https://aicte-india.org/schemes/students-development-schemes/PG-Scholarship-Scheme",
+        "old_evidence": null,
+        "new_evidence": "ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes/PG-Scholarship-Scheme (Caused by New"
       }
     ]
   },
@@ -24320,11 +25104,11 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-31T08:47:31+00:00",
-    "last_verified": "2026-12-31T08:47:31+00:00",
+    "last_seen": "2027-01-01T09:17:02+00:00",
+    "last_verified": "2027-01-01T09:17:02+00:00",
     "last_changed": "2026-11-11T22:00:34+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1826,
+    "current_snapshot_id": 1850,
     "discovered_via": "seed",
     "evidence": [
       {
@@ -24332,7 +25116,7 @@
         "value": "Reliance Foundation Scholarships",
         "evidence_text": "Reliance Foundation Scholarships",
         "source_url": "https://www.reliancefoundation.org/media/media-release/Reliance_Foundation_Scholarships_2026-27",
-        "snapshot_id": 1826,
+        "snapshot_id": 1850,
         "method": "page-meta:title"
       },
       {
@@ -24340,7 +25124,7 @@
         "value": "Reliance Foundation",
         "evidence_text": "Reliance Foundation’s Prestigious Scholarships Open For A...",
         "source_url": "https://www.reliancefoundation.org/media/media-release/Reliance_Foundation_Scholarships_2026-27",
-        "snapshot_id": 1826,
+        "snapshot_id": 1850,
         "method": "rule:provider-org-mention"
       },
       {
@@ -24348,7 +25132,7 @@
         "value": "Applications invited from first-year undergraduate and postgraduate students enrolled in full-time degree programmes across India",
         "evidence_text": "- Applications invited from first-year undergraduate and postgraduate students enrolled in full-time degree programmes across India",
         "source_url": "https://www.reliancefoundation.org/media/media-release/Reliance_Foundation_Scholarships_2026-27",
-        "snapshot_id": 1826,
+        "snapshot_id": 1850,
         "method": "rule:institution"
       },
       {
@@ -24356,7 +25140,7 @@
         "value": "Undergraduate, Postgraduate",
         "evidence_text": "## Reliance Foundation’s prestigious Scholarships open for applications: to award 5,100 first-year UG & PG students",
         "source_url": "https://www.reliancefoundation.org/media/media-release/Reliance_Foundation_Scholarships_2026-27",
-        "snapshot_id": 1826,
+        "snapshot_id": 1850,
         "method": "rule:level-keywords"
       },
       {
@@ -24364,7 +25148,7 @@
         "value": "2026-27",
         "evidence_text": "- 5,000 Undergraduate Scholarships and 100 Postgraduate Scholarships to be awarded for the academic year 2026–27",
         "source_url": "https://www.reliancefoundation.org/media/media-release/Reliance_Foundation_Scholarships_2026-27",
-        "snapshot_id": 1826,
+        "snapshot_id": 1850,
         "method": "rule:academic-year"
       },
       {
@@ -24372,7 +25156,7 @@
         "value": "Online",
         "evidence_text": "In addition to the grants, the Reliance Foundation Scholarships provide a holistic development journey with mentorship, leadership development programmes, networking opportunities, interactions with industry experts and a vibrant scholar community to build skills, confidence and perspective to create meaningful impact. Eligible students can apply online through https://scholarships.reliancefoundation.org/ . The undergraduate selection process includes an aptitude assessment and financial background, while postgraduate applicants will be assessed through academic merit, aptitude and other selection parameters. There is no fee at any stage of the application process.",
         "source_url": "https://www.reliancefoundation.org/media/media-release/Reliance_Foundation_Scholarships_2026-27",
-        "snapshot_id": 1826,
+        "snapshot_id": 1850,
         "method": "rule:application-mode"
       }
     ],
@@ -24460,7 +25244,7 @@
     "academic_year": "2019-20",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 49 consecutive runs ()",
+    "status_reason": "Official source unreachable for 50 consecutive runs ()",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 74.0,
     "score_breakdown": [
@@ -24510,8 +25294,8 @@
     "first_seen": "2026-11-11T22:00:41+00:00",
     "last_seen": "2026-11-11T22:16:51+00:00",
     "last_verified": "2026-11-11T22:16:51+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 49,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 50,
     "current_snapshot_id": 405,
     "discovered_via": "link",
     "evidence": [
@@ -25173,6 +25957,17 @@
         "source_url": "https://www.jnu.ac.in/content/fox-intl-fellowship",
         "old_evidence": null,
         "new_evidence": ""
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www.jnu.ac.in/content/fox-intl-fellowship",
+        "new_value": null,
+        "source_url": "https://www.jnu.ac.in/content/fox-intl-fellowship",
+        "old_evidence": null,
+        "new_evidence": ""
       }
     ]
   },
@@ -25261,8 +26056,8 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-31T08:47:33+00:00",
-    "last_verified": "2026-12-31T08:47:33+00:00",
+    "last_seen": "2027-01-01T09:17:04+00:00",
+    "last_verified": "2027-01-01T09:17:04+00:00",
     "last_changed": "2026-11-11T22:00:36+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1564,
@@ -25432,8 +26227,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 375,
@@ -25701,8 +26496,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 392,
@@ -25878,7 +26673,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 49 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 50 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 73.0,
     "score_breakdown": [
@@ -25928,8 +26723,8 @@
     "first_seen": "2026-11-11T22:00:41+00:00",
     "last_seen": "2026-11-11T22:16:52+00:00",
     "last_verified": "2026-11-11T22:16:52+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 49,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 50,
     "current_snapshot_id": 553,
     "discovered_via": "link",
     "evidence": [
@@ -26543,6 +27338,17 @@
         "source_url": "https://pdf.aicte.gov.in/",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://pdf.aicte.gov.in/",
+        "new_value": null,
+        "source_url": "https://pdf.aicte.gov.in/",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -26632,8 +27438,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:37+00:00",
-    "last_verified": "2026-12-31T08:47:37+00:00",
+    "last_seen": "2027-01-01T09:17:08+00:00",
+    "last_verified": "2027-01-01T09:17:08+00:00",
     "last_changed": "2026-11-11T22:00:40+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 300,
@@ -27165,11 +27971,11 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:38+00:00",
-    "last_seen": "2026-12-31T08:47:36+00:00",
-    "last_verified": "2026-12-31T08:47:36+00:00",
+    "last_seen": "2027-01-01T09:17:07+00:00",
+    "last_verified": "2027-01-01T09:17:07+00:00",
     "last_changed": "2026-11-11T22:00:38+00:00",
     "consecutive_failures": 0,
-    "current_snapshot_id": 1829,
+    "current_snapshot_id": 1853,
     "discovered_via": "sitemap",
     "evidence": [
       {
@@ -27177,7 +27983,7 @@
         "value": "Reliance Foundation UG Scholarships 2023",
         "evidence_text": "Reliance Foundation UG Scholarships 2023",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1829,
+        "snapshot_id": 1853,
         "method": "page-meta:title"
       },
       {
@@ -27185,7 +27991,7 @@
         "value": "Reliance Foundation",
         "evidence_text": "Open For Applications: 5,000 Reliance Foundation Scholars...",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1829,
+        "snapshot_id": 1853,
         "method": "rule:provider-org-mention"
       },
       {
@@ -27193,7 +27999,7 @@
         "value": "Since 1996, through the Dhirubhai Ambani Scholarships and Reliance Foundation Scholarships, Reliance has supported undergraduate scholarships for more than 18,000 young people, over half of them being women and nearly 2,800 people with disabilities. Many scholars have studied at premier institutes and have gone on to occupy leadership positions in their communities and organisations in India and abroad.",
         "evidence_text": "Since 1996, through the Dhirubhai Ambani Scholarships and Reliance Foundation Scholarships, Reliance has supported undergraduate scholarships for more than 18,000 young people, over half of them being women and nearly 2,800 people with disabilities. Many scholars have studied at premier institutes and have gone on to occupy leadership positions in their communities and organisations in India and abroad.",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1829,
+        "snapshot_id": 1853,
         "method": "rule:disability"
       },
       {
@@ -27201,7 +28007,7 @@
         "value": "Undergraduate",
         "evidence_text": "## Open for applications: 5,000 Reliance Foundation Scholarships for first year undergraduate students",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1829,
+        "snapshot_id": 1853,
         "method": "rule:level-keywords"
       },
       {
@@ -27209,7 +28015,7 @@
         "value": "2023-10-15",
         "evidence_text": "The Reliance Foundation Scholarships programme, one of India’s largest, inclusive and diverse scholarships initiatives for higher education, has opened applications to award 5,000 undergraduate scholarships for the academic year 2023-24. Applications are open until 15 October 2023 to all first-year regular undergraduate students across all branches of study.",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1829,
+        "snapshot_id": 1853,
         "method": "rule:date-label"
       },
       {
@@ -27217,7 +28023,7 @@
         "value": "The Reliance Foundation Scholarships programme, one of India’s largest, inclusive and diverse scholarships initiatives for higher education, has opened applications to award 5,000 undergraduate scholarships for the academic year 2023-24. Applications are open until 15 October 2023 to all first-year ",
         "evidence_text": "The Reliance Foundation Scholarships programme, one of India’s largest, inclusive and diverse scholarships initiatives for higher education, has opened applications to award 5,000 undergraduate scholarships for the academic year 2023-24. Applications are open until 15 October 2023 to all first-year regular undergraduate students across all branches of study.",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1829,
+        "snapshot_id": 1853,
         "method": "rule:status-statement"
       },
       {
@@ -27225,7 +28031,7 @@
         "value": "2023-24",
         "evidence_text": "The Reliance Foundation Scholarships programme, one of India’s largest, inclusive and diverse scholarships initiatives for higher education, has opened applications to award 5,000 undergraduate scholarships for the academic year 2023-24. Applications are open until 15 October 2023 to all first-year regular undergraduate students across all branches of study.",
         "source_url": "https://www.reliancefoundation.org/media/media-release/open-for-applications-5000-reliance-foundation-scholarships",
-        "snapshot_id": 1829,
+        "snapshot_id": 1853,
         "method": "rule:academic-year"
       }
     ],
@@ -27626,8 +28432,8 @@
       }
     ],
     "first_seen": "2026-11-11T21:21:17+00:00",
-    "last_seen": "2026-12-31T08:47:34+00:00",
-    "last_verified": "2026-12-31T08:47:34+00:00",
+    "last_seen": "2027-01-01T09:17:06+00:00",
+    "last_verified": "2027-01-01T09:17:06+00:00",
     "last_changed": "2026-11-11T22:00:37+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1173,
@@ -27836,8 +28642,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 552,
@@ -28168,8 +28974,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-26T10:33:02+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 372,
@@ -28430,8 +29236,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-11T22:00:40+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 399,
@@ -28642,7 +29448,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 49 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 50 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 67.0,
     "score_breakdown": [
@@ -28692,8 +29498,8 @@
     "first_seen": "2026-11-11T22:00:41+00:00",
     "last_seen": "2026-11-11T22:16:52+00:00",
     "last_verified": "2026-11-11T22:16:52+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 49,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 50,
     "current_snapshot_id": 553,
     "discovered_via": "link",
     "evidence": [
@@ -29291,6 +30097,17 @@
         "source_url": "https://pdf.aicte.gov.in/",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://pdf.aicte.gov.in/",
+        "new_value": null,
+        "source_url": "https://pdf.aicte.gov.in/",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -29331,7 +30148,7 @@
     "academic_year": "Not specified",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 51 consecutive runs (ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes (Caused by NewConnectionError(\"HTTPS)",
+    "status_reason": "Official source unreachable for 52 consecutive runs (ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes (Caused by NewConnectionError(\"HTTPS)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 67.0,
     "score_breakdown": [
@@ -29381,8 +30198,8 @@
     "first_seen": "2026-11-11T21:21:17+00:00",
     "last_seen": "2026-11-11T21:21:17+00:00",
     "last_verified": "2025-10-01",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 51,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 52,
     "current_snapshot_id": 2,
     "discovered_via": "seed",
     "evidence": [
@@ -30042,6 +30859,17 @@
         "source_url": "https://aicte-india.org/schemes/students-development-schemes",
         "old_evidence": null,
         "new_evidence": "ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes (Caused by NewConnectionError(\"HTTPS"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://aicte-india.org/schemes/students-development-schemes",
+        "new_value": null,
+        "source_url": "https://aicte-india.org/schemes/students-development-schemes",
+        "old_evidence": null,
+        "new_evidence": "ConnectionError: HTTPSConnectionPool(host='aicte-india.org', port=443): Max retries exceeded with url: /schemes/students-development-schemes (Caused by NewConnectionError(\"HTTPS"
       }
     ]
   },
@@ -30080,7 +30908,7 @@
     "academic_year": "Not specified",
     "status_statement": "The access to the DAAD portal opens at least 6 weeks before the application deadline.",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 8 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 9 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 67.0,
     "score_breakdown": [
@@ -30130,8 +30958,8 @@
     "first_seen": "2026-11-11T22:00:40+00:00",
     "last_seen": "2026-12-18T07:34:43+00:00",
     "last_verified": "2026-12-18T07:34:43+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 8,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 9,
     "current_snapshot_id": 1585,
     "discovered_via": "link",
     "evidence": [
@@ -30595,6 +31423,17 @@
         "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?detail=50015492",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?detail=50015492",
+        "new_value": null,
+        "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?detail=50015492",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -30636,7 +31475,7 @@
     "academic_year": "2019-20",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 49 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 50 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 67.0,
     "score_breakdown": [
@@ -30686,8 +31525,8 @@
     "first_seen": "2026-11-11T21:21:17+00:00",
     "last_seen": "2026-11-11T22:16:44+00:00",
     "last_verified": "2026-11-11T22:16:44+00:00",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 49,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 50,
     "current_snapshot_id": 481,
     "discovered_via": "seed",
     "evidence": [
@@ -31383,6 +32222,17 @@
         "source_url": "https://www.aicte.gov.in/opportunities/students/overview",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www.aicte.gov.in/opportunities/students/overview",
+        "new_value": null,
+        "source_url": "https://www.aicte.gov.in/opportunities/students/overview",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -31816,8 +32666,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:40+00:00",
-    "last_seen": "2026-12-31T08:47:37+00:00",
-    "last_verified": "2026-12-31T08:47:37+00:00",
+    "last_seen": "2027-01-01T09:17:08+00:00",
+    "last_verified": "2027-01-01T09:17:08+00:00",
     "last_changed": "2026-11-11T22:00:40+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 334,
@@ -31923,7 +32773,7 @@
     "academic_year": "2018-19",
     "status_statement": "Not specified",
     "lifecycle_status": "NO_LONGER_VERIFIABLE",
-    "status_reason": "Official source unreachable for 51 consecutive runs (HTTP 403)",
+    "status_reason": "Official source unreachable for 52 consecutive runs (HTTP 403)",
     "verification_status": "REVIEW_REQUIRED",
     "confidence": 59.0,
     "score_breakdown": [
@@ -31973,8 +32823,8 @@
     "first_seen": "2026-11-11T21:21:17+00:00",
     "last_seen": "2026-11-11T21:21:17+00:00",
     "last_verified": "2025-10-01",
-    "last_changed": "2026-12-31T08:47:40+00:00",
-    "consecutive_failures": 51,
+    "last_changed": "2027-01-01T09:17:11+00:00",
+    "consecutive_failures": 52,
     "current_snapshot_id": 21,
     "discovered_via": "seed",
     "evidence": [
@@ -32610,6 +33460,17 @@
         "source_url": "https://www.pmrf.in/",
         "old_evidence": null,
         "new_evidence": "HTTP 403"
+      },
+      {
+        "detected_at": "2027-01-01T09:17:11+00:00",
+        "run_id": 53,
+        "change_type": "SOURCE_UNREACHABLE",
+        "field": "official_source_url",
+        "old_value": "https://www.pmrf.in/",
+        "new_value": null,
+        "source_url": "https://www.pmrf.in/",
+        "old_evidence": null,
+        "new_evidence": "HTTP 403"
       }
     ]
   },
@@ -32698,8 +33559,8 @@
       }
     ],
     "first_seen": "2026-11-12T09:19:26+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
     "last_changed": "2026-11-12T09:19:26+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 633,
@@ -32833,8 +33694,8 @@
       }
     ],
     "first_seen": "2026-11-13T09:09:25+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
     "last_changed": "2026-11-13T09:09:25+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 644,
@@ -32965,8 +33826,8 @@
       }
     ],
     "first_seen": "2026-12-04T02:54:43+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
     "last_changed": "2026-12-04T02:54:43+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 1264,
@@ -33116,8 +33977,8 @@
       }
     ],
     "first_seen": "2026-11-11T22:00:41+00:00",
-    "last_seen": "2026-12-31T08:47:38+00:00",
-    "last_verified": "2026-12-31T08:47:38+00:00",
+    "last_seen": "2027-01-01T09:17:09+00:00",
+    "last_verified": "2027-01-01T09:17:09+00:00",
     "last_changed": "2026-11-12T09:19:26+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 631,
@@ -33298,8 +34159,8 @@
       }
     ],
     "first_seen": "2026-11-12T09:19:26+00:00",
-    "last_seen": "2026-12-31T08:47:40+00:00",
-    "last_verified": "2026-12-31T08:47:40+00:00",
+    "last_seen": "2027-01-01T09:17:11+00:00",
+    "last_verified": "2027-01-01T09:17:11+00:00",
     "last_changed": "2026-11-12T09:19:26+00:00",
     "consecutive_failures": 0,
     "current_snapshot_id": 632,
